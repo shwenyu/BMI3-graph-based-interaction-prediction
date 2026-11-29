@@ -1,0 +1,70 @@
+{
+  "datasets": [
+    "nr",
+    "gpcr",
+    "ic",
+    "e"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "modes": [
+    "random",
+    "drug",
+    "protein"
+  ],
+  "test_fractions": {
+    "random": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "drug": [
+      0.2
+    ],
+    "protein": [
+      0.2
+    ]
+  },
+  "validation_fraction": 0.1,
+  "restore_validation": false,
+  "top_n": 10,
+  "methods": [
+    "random",
+    "target-degree",
+    "drug-only",
+    "protein-only",
+    "two-sided",
+    "two-sided-topk",
+    "two-sided-power",
+    "adaptive"
+  ],
+  "implementation": "vectorized",
+  "alpha_grid": [
+    0.5,
+    0.25,
+    0.75
+  ],
+  "top_k_grid": [
+    5,
+    10,
+    20
+  ],
+  "q_grid": [
+    1.0,
+    2.0
+  ],
+  "restart_grid": [
+    0.5,
+    0.3,
+    0.7
+  ],
+  "rwr_tolerance": 1e-08,
+  "rwr_max_iterations": 1000,
+  "eta_drug": 1.0,
+  "eta_protein": 1.0
+}

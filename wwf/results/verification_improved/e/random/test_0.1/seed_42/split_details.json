@@ -1,0 +1,18 @@
+{
+  "mode": "random",
+  "seed": 42,
+  "requested_test_fraction": 0.1,
+  "validation_fraction_of_remaining": 0.1,
+  "rounding": "floor",
+  "fraction_denominator": "known_edges",
+  "total_known_edges": 2926,
+  "train_edges": 2371,
+  "validation_edges": 263,
+  "test_edges": 292,
+  "test_edge_fraction_actual": 0.09979494190020506,
+  "validation_edge_fraction_of_remaining_actual": 0.09984813971146546,
+  "validation_candidates": 292817,
+  "test_candidates": 292846,
+  "test_drugs_without_visible_edges": 20,
+  "test_proteins_without_visible_edges": 39
+}

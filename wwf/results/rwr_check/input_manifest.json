@@ -1,0 +1,24 @@
+{
+  "nr": [
+    {
+      "file": "nr_admat_dgc.txt",
+      "bytes": 3393,
+      "sha256": "74256ec88b415dbdb93735e93797955e82587f3154988e99787a4e604111963b"
+    },
+    {
+      "file": "nr_simmat_dc.txt",
+      "bytes": 24957,
+      "sha256": "f80e101f284934b85c5dc7601ecaca2cc86c62a946141b2587f3ac8482c9a7c1"
+    },
+    {
+      "file": "nr_simmat_dg.txt",
+      "bytes": 12303,
+      "sha256": "5bf651f310b037320fe5d8aa61dfa15e0d8af4b0fd50c3969201085e64b631e1"
+    },
+    {
+      "file": "bind_orfhsa_drug_nr.txt",
+      "bytes": 1431,
+      "sha256": "22780b068eb828fe17f447a8ebb71b5ab3c3d0ef3f115163e584575e926d99df"
+    }
+  ]
+}

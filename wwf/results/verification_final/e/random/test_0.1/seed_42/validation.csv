@@ -1,0 +1,22 @@
+method,trial,parameters,validation_ap,converged
+two-sided,0,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": null}",0.437785767148012,True
+two-sided,1,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": null}",0.4265973766724079,True
+two-sided,2,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": null}",0.08464414336905268,True
+two-sided-topk,0,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": 5}",0.6228530601194594,True
+two-sided-topk,1,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": 10}",0.6254968635655851,True
+two-sided-topk,2,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": 20}",0.601406271021112,True
+two-sided-topk,3,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": 5}",0.601793504604721,True
+two-sided-topk,4,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": 10}",0.6082268524884294,True
+two-sided-topk,5,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": 20}",0.5660372015910772,True
+two-sided-topk,6,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": 5}",0.33229282629672807,True
+two-sided-topk,7,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": 10}",0.3099712314381298,True
+two-sided-topk,8,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": 20}",0.3131666932192639,True
+two-sided-power,0,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": null}",0.437785767148012,True
+two-sided-power,1,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 2.0, ""top_k"": null}",0.5682540056047444,True
+two-sided-power,2,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": null}",0.4265973766724079,True
+two-sided-power,3,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 2.0, ""top_k"": null}",0.5477464290638338,True
+two-sided-power,4,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": null}",0.08464414336905268,True
+two-sided-power,5,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 2.0, ""top_k"": null}",0.5257430344297772,True
+adaptive,0,"{""adaptive"": true, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": null}",0.2802460029285934,True
+adaptive,1,"{""adaptive"": true, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": null}",0.3906534984353657,True
+adaptive,2,"{""adaptive"": true, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": null}",0.08294616126328203,True

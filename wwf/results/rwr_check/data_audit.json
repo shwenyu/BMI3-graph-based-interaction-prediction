@@ -1,0 +1,34 @@
+{
+  "nr": {
+    "dataset": "nr",
+    "drugs": 54,
+    "proteins": 26,
+    "edges": 90,
+    "density": 0.0641025641025641,
+    "source_orientation": "protein_rows; transposed",
+    "internal_orientation": "drug_rows, protein_columns",
+    "similarities": {
+      "drug": {
+        "original_minimum": 0.013158,
+        "original_maximum": 1.0,
+        "original_max_asymmetry": 0.07500000000000001,
+        "original_nonunit_diagonal": 0,
+        "preprocessing": "arithmetic symmetrization, optional divide by maximum, zero diagonal",
+        "scale_divisor": 1.0,
+        "processed_minimum": 0.0,
+        "processed_maximum": 1.0
+      },
+      "protein": {
+        "original_minimum": 0.0179332965382288,
+        "original_maximum": 1.0,
+        "original_max_asymmetry": 0.0,
+        "original_nonunit_diagonal": 0,
+        "preprocessing": "arithmetic symmetrization, optional divide by maximum, zero diagonal",
+        "scale_divisor": 1.0,
+        "processed_minimum": 0.0,
+        "processed_maximum": 0.728869042945886
+      }
+    },
+    "edge_list_crosscheck": "passed"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "nr": {
+    "dataset": "nr",
+    "drugs": 54,
+    "proteins": 26,
+    "edges": 90,
+    "density": 0.0641025641025641,
+    "source_orientation": "protein_rows; transposed",
+    "internal_orientation": "drug_rows, protein_columns",
+    "similarities": {
+      "drug": {
+        "original_minimum": 0.013158,
+        "original_maximum": 1.0,
+        "original_max_asymmetry": 0.07500000000000001,
+        "original_nonunit_diagonal": 0,
+        "preprocessing": "arithmetic symmetrization, optional divide by maximum, zero diagonal",
+        "scale_divisor": 1.0,
+        "processed_minimum": 0.0,
+        "processed_maximum": 1.0
+      },
+      "protein": {
+        "original_minimum": 0.0179332965382288,
+        "original_maximum": 1.0,
+        "original_max_asymmetry": 0.0,
+        "original_nonunit_diagonal": 0,
+        "preprocessing": "arithmetic symmetrization, optional divide by maximum, zero diagonal",
+        "scale_divisor": 1.0,
+        "processed_minimum": 0.0,
+        "processed_maximum": 0.728869042945886
+      }
+    },
+    "edge_list_crosscheck": "passed"
+  },
+  "gpcr": {
+    "dataset": "gpcr",
+    "drugs": 223,
+    "proteins": 95,
+    "edges": 635,
+    "density": 0.029974038234599952,
+    "source_orientation": "protein_rows; transposed",
+    "internal_orientation": "drug_rows, protein_columns",
+    "similarities": {
+      "drug": {
+        "original_minimum": 0.0,
+        "original_maximum": 1.0,
+        "original_max_asymmetry": 0.18518500000000004,
+        "original_nonunit_diagonal": 7,
+        "preprocessing": "arithmetic symmetrization, optional divide by maximum, zero diagonal",
+        "scale_divisor": 1.0,
+        "processed_minimum": 0.0,
+        "processed_maximum": 1.0
+      },
+      "protein": {
+        "original_minimum": 0.00892998678417585,
+        "original_maximum": 1.0,
+        "original_max_asymmetry": 0.0,
+        "original_nonunit_diagonal": 0,
+        "preprocessing": "arithmetic symmetrization, optional divide by maximum, zero diagonal",
+        "scale_divisor": 1.0,
+        "processed_minimum": 0.0,
+        "processed_maximum": 0.918329683436346
+      }
+    },
+    "edge_list_crosscheck": "passed"
+  },
+  "ic": {
+    "dataset": "ic",
+    "drugs": 210,
+    "proteins": 204,
+    "edges": 1476,
+    "density": 0.034453781512605045,
+    "source_orientation": "protein_rows; transposed",
+    "internal_orientation": "drug_rows, protein_columns",
+    "similarities": {
+      "drug": {
+        "original_minimum": 0.0,
+        "original_maximum": 1.0,
+        "original_max_asymmetry": 0.164871,
+        "original_nonunit_diagonal": 5,
+        "preprocessing": "arithmetic symmetrization, optional divide by maximum, zero diagonal",
+        "scale_divisor": 1.0,
+        "processed_minimum": 0.0,
+        "processed_maximum": 1.0
+      },
+      "protein": {
+        "original_minimum": 0.00231565935342984,
+        "original_maximum": 1.0,
+        "original_max_asymmetry": 0.0,
+        "original_nonunit_diagonal": 0,
+        "preprocessing": "arithmetic symmetrization, optional divide by maximum, zero diagonal",
+        "scale_divisor": 1.0,
+        "processed_minimum": 0.0,
+        "processed_maximum": 0.876797344000581
+      }
+    },
+    "edge_list_crosscheck": "passed"
+  },
+  "e": {
+    "dataset": "e",
+    "drugs": 445,
+    "proteins": 664,
+    "edges": 2926,
+    "density": 0.009902531474211452,
+    "source_orientation": "protein_rows; transposed",
+    "internal_orientation": "drug_rows, protein_columns",
+    "similarities": {
+      "drug": {
+        "original_minimum": 0.0,
+        "original_maximum": 1.0,
+        "original_max_asymmetry": 0.091667,
+        "original_nonunit_diagonal": 17,
+        "preprocessing": "arithmetic symmetrization, optional divide by maximum, zero diagonal",
+        "scale_divisor": 1.0,
+        "processed_minimum": 0.0,
+        "processed_maximum": 1.0
+      },
+      "protein": {
+        "original_minimum": 0.00397573887441264,
+        "original_maximum": 1.0,
+        "original_max_asymmetry": 0.0,
+        "original_nonunit_diagonal": 0,
+        "preprocessing": "arithmetic symmetrization, optional divide by maximum, zero diagonal",
+        "scale_divisor": 1.0,
+        "processed_minimum": 0.0,
+        "processed_maximum": 0.981963773085782
+      }
+    },
+    "edge_list_crosscheck": "passed"
+  }
+}

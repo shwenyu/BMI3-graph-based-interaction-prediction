@@ -1,0 +1,8 @@
+{
+  "python": "3.14.7",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "metadata_policy": "Only dependency versions and measurement definitions are recorded; host identity, local paths and calendar timestamps are omitted.",
+  "memory_scope": "peak tracemalloc allocations during final scoring, excludes loaded inputs; not RSS",
+  "timing_scope": "wall seconds; scoring includes tracemalloc overhead; tuning excludes final scoring"
+}
