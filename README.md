@@ -2,12 +2,13 @@
 
 ## Run the benchmark
 
-The full benchmark was verified with Python 3.12.2, NumPy 1.26.4 and Matplotlib 3.9.2.
+The full benchmark was verified with Python 3.12.2, NumPy 1.26.4, Matplotlib 3.9.2
+and SciPy 1.13.1. SciPy provides the t distribution for repeated-edge-split plots.
 Run these commands from the repository root. Each experiment needs a new or empty
 output directory. `--no-plots` runs the numerical benchmark with NumPy alone.
 
 ```bash
-python -m pip install numpy matplotlib
+python -m pip install numpy matplotlib scipy
 python source/check.py
 python source/run.py --output output/final-edge
 ```
@@ -71,8 +72,16 @@ The pair fallback and node holdouts draw from [PR #2](https://github.com/shwenyu
   least one hidden positive. `summary.csv` reports means and standard
   deviations across seeds. Scoring time is the median of repeated scoring
   calls, excluding data loading, parameter selection and metric computation.
-- `benchmark.png` and `benchmark.pdf` visualize all five metrics. Plotting is
-  also available separately with `python source/plot_benchmark.py --output output/final-edge`.
+- `benchmark.png` and `benchmark.pdf` visualize the five mean metrics. The
+  time axis is logarithmic and reports milliseconds. Replot an experiment with
+  `python source/plot_benchmark.py --output output/final-edge`.
+- For repeated random edge splits, `pairwise_significance.csv` contains paired
+  t-tests for the four ranking metrics. Differences are paired by seed, with
+  standard error `SD * sqrt(1/n + test_edges/visible_edges)` using the mean edge
+  ratio over paired splits. Holm adjustment covers all method pairs, datasets
+  and ranking metrics (336 comparisons for the default run). Figure brackets
+  mark adjusted p-values below 0.05 for Two-sided Top-k versus another method.
+  These comparisons are exploratory because the splits share recorded edges.
 - `splits.csv`, `parameters.csv` and `experiment.json` record the known edge
   partitions, validation choices, software versions and input hashes.
 - `predictions.csv` ranks unrecorded targets using the full recorded graph and
@@ -80,3 +89,11 @@ The pair fallback and node holdouts draw from [PR #2](https://github.com/shwenyu
   skip this output.
 - `--compare-backends` checks that the explicit loops and NumPy calculations
   agree and times both for runs that select the active-neighbour rule.
+
+## Benchmark figure
+
+The published [PNG](results/benchmark.png), [PDF](results/benchmark.pdf),
+[summary](results/summary.csv) and [paired comparisons](results/pairwise_significance.csv)
+use the default random edge splits for seeds 42–51 and single-threaded BLAS.
+
+![Mean benchmark results for seeds 42–51](results/benchmark.png)
