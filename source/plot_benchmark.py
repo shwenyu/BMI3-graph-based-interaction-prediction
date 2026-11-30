@@ -1,18 +1,22 @@
 """Draw the benchmark summary. AI-assisted; sources are listed in README.md."""
 import argparse
 import csv
+import json
+from math import floor, log10
 from pathlib import Path
 
 import numpy as np
 from data import project_path
+from significance import pairwise_tests
 
 METHODS = {
     "random": "Random", "target-degree": "Target degree", "dti-only": "DTI paths",
     "drug-only": "Drug only", "protein-only": "Protein only",
-    "two-sided": "Two-sided", "two-sided-topk": "Top-k fusion",
+    "two-sided": "Two-sided", "two-sided-topk": "Two-sided Top-k",
 }
-DATASETS = {"e": "Enzyme", "ic": "Ion channel", "gpcr": "GPCR", "nr": "Nuclear receptor"}
-COLORS = ("#80a2d3", "#f5b264", "#00baee", "#82cfad", "#57c1b5", "#bbcf5c", "#ebdf5a")
+DATASETS = {"e": "Enzyme", "ic": "Ion channel", "gpcr": "GPCR", "nr": "Nuclear\nreceptor"}
+COLORS = dict(zip(METHODS, ("#80a2d3", "#f5b264", "#82cfad", "#57c1b5",
+                          "#bbcf5c", "#00baee", "#ebdf5a")))
 METRICS = ("ap", "auroc", "macro_top_precision", "macro_top_recall", "score_seconds")
 
 
@@ -54,31 +58,87 @@ def read_results(results):
     return tables
 
 
-def draw_panel(ax, tables, metric, label, methods):
+def draw_panel(ax, tables, metric, label, methods, comparisons):
+    from matplotlib.patches import Rectangle
     from matplotlib.ticker import PercentFormatter
 
     datasets = [code for code in DATASETS if code in tables]
     datasets.extend(code for code in tables if code not in DATASETS)
     positions = np.arange(len(datasets))
-    width = 0.8 / len(methods)
-    scale = 1000 if metric == "score_seconds" else 1
-    colors = dict(zip(METHODS, COLORS))
-    for index, method in enumerate(methods):
-        means = [tables[code][method][f"{metric}_mean"] for code in datasets]
-        errors = [tables[code][method][f"{metric}_sd"] for code in datasets]
-        means = [np.nan if value is None else scale * value for value in means]
-        errors = [0 if value is None else scale * value for value in errors]
-        offset = (index - (len(methods) - 1) / 2) * width
-        ax.bar(positions + offset, means, width, yerr=errors, label=METHODS[method],
-               color=colors[method], capsize=2, error_kw={"linewidth": 0.8})
-    ax.set_xticks(positions, [DATASETS.get(code, code) for code in datasets])
-    ax.set_ylabel(label)
-    ax.set_ylim(bottom=0)
-    if metric != "score_seconds":
-        ax.yaxis.set_major_formatter(PercentFormatter(1, decimals=0))
-    ax.grid(axis="y", color="#E5E5E5")
+    width = 0.76 / len(methods)
+    offsets = {method: (i - (len(methods) - 1) / 2) * width for i, method in enumerate(methods)}
+    runtime = metric == "score_seconds"
+    values = {}
+    for method in methods:
+        means = [tables[dataset][method][f"{metric}_mean"] for dataset in datasets]
+        values[method] = np.array([float("nan") if value is None else value for value in means])
+        if runtime:
+            values[method] *= 1000
+            values[method][values[method] <= 0] = np.nan
+
+    finite = [value for means in values.values() for value in means if np.isfinite(value)]
+    highest = max(finite, default=0.0)
+    bottom = 10 ** floor(log10(min(finite, default=1.0))) if runtime else 0.0
+    if runtime:
+        ax.set_yscale("log")
+        ax.set_ylim(bottom, max(bottom * 10, highest * 1.65))
+        ax.set_ylabel("Milliseconds (log scale)", fontsize=10)
+    else:
+        ax.set_ylim(0, min(1, max(0.05, highest * 1.12)))
+        ax.yaxis.set_major_formatter(PercentFormatter(1, decimals=1 if highest < 0.25 else 0))
+    for method in methods:
+        ax.bar(positions + offsets[method], values[method] - bottom, width,
+               bottom=bottom, label=METHODS[method], color=COLORS[method])
+    if not runtime:
+        add_brackets(ax, datasets, values, offsets, comparisons, metric)
+
+    ax.set_xticks(positions, [DATASETS.get(code, code) for code in datasets], fontsize=10)
+    ax.set_xlim(-0.48, len(datasets) - 0.52)
+    ax.tick_params(axis="y", labelsize=10)
+    ax.grid(axis="y", color="#E4E4E4", linewidth=0.8)
     ax.set_axisbelow(True)
-    ax.spines[["top", "right"]].set_visible(False)
+    for spine in ax.spines.values():
+        spine.set_color("#454545")
+        spine.set_linewidth(0.85)
+    ax.add_patch(Rectangle((0, 1), 1, 0.12, transform=ax.transAxes, clip_on=False,
+                           facecolor="#E4E4E4", edgecolor="#454545", linewidth=0.85))
+    ax.text(0.5, 1.06, label, transform=ax.transAxes, ha="center", va="center",
+            fontsize=12, fontweight="bold")
+
+
+def add_brackets(ax, datasets, values, offsets, comparisons, metric):
+    upper = ax.get_ylim()[1]
+    ticks = [tick for tick in ax.get_yticks() if 0 <= tick <= upper]
+    step = upper * 0.095
+    for index, dataset in enumerate(datasets):
+        pairs = [row for row in comparisons if row["shown_in_figure"]
+                 and row["dataset"] == dataset and row["metric"] == metric]
+        pairs.sort(key=lambda row: offsets[row["method_a"]], reverse=True)
+        highest = max((means[index] for means in values.values() if np.isfinite(means[index])), default=0)
+        for level, row in enumerate(pairs, start=1):
+            left = index + offsets[row["method_a"]]
+            right = index + offsets[row["method_b"]]
+            y = highest + level * step
+            tip = y - 0.18 * step
+            ax.plot([left, left, right, right], [tip, y, y, tip], color="#333333", linewidth=0.8)
+            ax.text((left + right) / 2, y + 0.10 * step, row["significance"],
+                    ha="center", va="bottom", fontsize=9.5)
+            upper = max(upper, y + 1.40 * step)
+    ax.set_yticks(ticks)
+    ax.set_ylim(0, upper)
+
+
+def figure_title(experiment, tables):
+    title = "DTI benchmark by dataset"
+    seeds = sorted(experiment.get("config", {}).get("seed", []))
+    if len(seeds) == 1:
+        return f"{title} · seed {seeds[0]}"
+    if seeds and seeds == list(range(seeds[0], seeds[-1] + 1)):
+        return f"{title} · mean across seeds {seeds[0]}–{seeds[-1]}"
+    counts = {row["runs"] for table in tables.values() for row in table.values()}
+    if len(counts) == 1 and min(counts) > 1:
+        return f"{title} · mean across {min(counts)} seeds"
+    return title
 
 
 def plot_results(tables, output):
@@ -91,17 +151,34 @@ def plot_results(tables, output):
     first = next(iter(tables.values()))
     methods = [method for method in METHODS if method in first]
     top_n = next(iter(first.values()))["top_n"]
-    labels = ("Average precision", "AUROC", f"Precision in top {top_n}",
-              f"Recall in top {top_n}", "Scoring time (ms)")
-    fig, axes = plt.subplots(2, 3, figsize=(16, 8))
-    for ax, metric, label in zip(axes.flat, METRICS, labels):
-        draw_panel(ax, tables, metric, label, methods)
+    receipt = output / "experiment.json"
+    experiment = json.loads(receipt.read_text()) if receipt.is_file() else {}
+    comparisons = pairwise_tests(output, experiment, tables, METRICS[:-1], methods)
+    if comparisons:
+        with (output / "pairwise_significance.csv").open("w", newline="") as handle:
+            writer = csv.DictWriter(handle, fieldnames=list(comparisons[0]), lineterminator="\n")
+            writer.writeheader()
+            writer.writerows(comparisons)
+
+    labels = ("Average precision (AP)", "AUROC", f"Mean precision in top {top_n} targets",
+              f"Mean recall in top {top_n} targets", "Scoring time")
+    fig, axes = plt.subplots(2, 3, figsize=(15, 8.2))
+    fig.subplots_adjust(left=0.063, right=0.98, bottom=0.09, top=0.86, wspace=0.25, hspace=0.42)
+    fig.suptitle(figure_title(experiment, tables), fontsize=17, fontweight="bold", y=0.963)
+    panels = (axes[0, 0], axes[0, 1], axes[1, 0], axes[1, 1], axes[0, 2])
+    for ax, metric, label in zip(panels, METRICS, labels):
+        draw_panel(ax, tables, metric, label, methods, comparisons)
     handles, names = axes[0, 0].get_legend_handles_labels()
-    axes[1, 2].axis("off")
-    fig.legend(handles, names, loc="upper center", ncol=len(methods), frameon=False)
-    fig.tight_layout(rect=(0, 0, 1, 0.94))
-    for extension in ("png", "pdf"):
-        fig.savefig(output / f"benchmark.{extension}", dpi=220)
+    legend = axes[1, 2]
+    legend.set_axis_off()
+    legend.legend(handles, names, loc="center", bbox_to_anchor=(0.5, 0.62 if comparisons else 0.5),
+                  ncol=2, frameon=False, columnspacing=1.0, fontsize=10)
+    if comparisons:
+        legend.text(0.5, 0.30, "Holm-adjusted p   * < 0.05   ** < 0.01   *** < 0.001",
+                    fontsize=10, ha="center", va="center")
+    fig.savefig(output / "benchmark.png", dpi=300)
+    with plt.rc_context({"pdf.fonttype": 42}):
+        fig.savefig(output / "benchmark.pdf")
     plt.close(fig)
 
 
