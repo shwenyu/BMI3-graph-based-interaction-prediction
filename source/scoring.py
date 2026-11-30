@@ -40,8 +40,10 @@ def drug_only(visible, similarity):
     """Weight every non-self neighbour, including neighbours with no edges."""
     graph = validate_graph(visible)
     weights = similarity_weights(similarity, graph.shape[0])
-    total = weights.sum(axis=1, keepdims=True)
-    return np.divide(weights @ graph, total, out=np.zeros_like(graph), where=total > 0)
+    # Each output row is the weighted sum of the visible adjacency rows.
+    votes_by_target = np.dot(weights, graph)
+    total_weight = weights.sum(axis=1, keepdims=True)
+    return np.divide(votes_by_target, total_weight, out=np.zeros_like(graph), where=total_weight > 0)
 
 
 def protein_only(visible, similarity):
@@ -90,7 +92,7 @@ def neighbour_scores(visible, similarity, ids=None, k=None, power=1.0,
         chosen /= chosen.sum()
         available[query] = True
         if backend == "vectorized":
-            scores[query] = chosen @ graph[neighbours]
+            scores[query] = np.dot(chosen, graph[neighbours])
         else:
             for position, neighbour in enumerate(neighbours):
                 for target in range(graph.shape[1]):
@@ -116,35 +118,47 @@ def fuse_scores(drug_scores, protein_scores, alpha, drug_available=None,
                      out=np.zeros_like(drug), where=total > 0)
 
 
+def topk_weights(similarity, count, k):
+    weights = similarity_weights(similarity, count)
+    for row in weights:
+        # A stable sort keeps the original order when similarities tie.
+        order = np.argsort(-row, kind="stable")
+        row[order[k:]] = 0
+    totals = weights.sum(axis=1, keepdims=True)
+    return np.divide(weights, totals, out=np.zeros_like(weights), where=totals > 0)
+
+
 def pair_voting(visible, drug_similarity, protein_similarity, k):
     """PR #2: select structural neighbours before inspecting visible degrees."""
     graph = validate_graph(visible)
 
-    def weights(similarity, count):
-        selected = similarity_weights(similarity, count)
-        if k < count:
-            discard = np.argsort(-selected, axis=1, kind="stable")[:, k:]
-            np.put_along_axis(selected, discard, 0.0, axis=1)
-        totals = selected.sum(axis=1, keepdims=True)
-        return np.divide(selected, totals, out=np.zeros_like(selected), where=totals > 0)
-
-    drug = weights(drug_similarity, graph.shape[0])
-    protein = weights(protein_similarity, graph.shape[1])
+    drug = topk_weights(drug_similarity, graph.shape[0], k)
+    protein = topk_weights(protein_similarity, graph.shape[1], k)
     drug_available = drug.any(axis=1)[:, None] & graph.any(axis=0)
     protein_available = graph.any(axis=1)[:, None] & protein.any(axis=1)
-    return drug @ graph, graph @ protein.T, drug_available, protein_available
+    drug_scores = np.dot(drug, graph)
+    protein_scores = np.dot(graph, protein.T)
+    return drug_scores, protein_scores, drug_available, protein_available
 
 
 def pair_fusion(drug, protein, drug_available, protein_available, alpha):
     combined = two_sided(drug, protein, alpha)
-    return np.where(drug_available, np.where(protein_available, combined, drug),
-                    np.where(protein_available, protein, 0.0))
+    scores = np.zeros_like(combined)
+    both_sides = drug_available & protein_available
+    drug_side_only = drug_available & ~protein_available
+    protein_side_only = protein_available & ~drug_available
+    scores[both_sides] = combined[both_sides]
+    scores[drug_side_only] = drug[drug_side_only]
+    scores[protein_side_only] = protein[protein_side_only]
+    return scores
 
 
 def dti_only(visible):
     """Count drug-protein-drug-protein paths without immediate backtracking."""
     graph = validate_graph(visible)
-    walks = graph @ graph.T @ graph
+    shared_targets = np.dot(graph, graph.T)
+    walks = np.dot(shared_targets, graph)
+    # A backtrack can reuse the first or last edge. Count the overlap once.
     repeated = graph * (graph.sum(axis=1, keepdims=True) +
                         graph.sum(axis=0, keepdims=True) - 1)
     return np.maximum(walks - repeated, 0)
