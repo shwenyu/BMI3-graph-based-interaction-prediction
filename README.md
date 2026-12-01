@@ -107,8 +107,9 @@ use the default random edge splits for seeds 42–51 and single-threaded BLAS.
 S1 uses validation edges only. At each plotted k or alpha, each split contributes
 its best validation AP over the remaining allowed settings. The lines average
 these values over seeds 42–51 for each dataset. The CSV also includes the validation AP profile over k for active neighbours.
-S2 plots the winning k for each seed in a separate panel per dataset, including
-the structural fallback whenever it wins (fixed k = 10). The two alpha
+S2 plots the active-rule k with highest validation AP per dataset and seed over
+interior fusion weights (0.25, 0.50, 0.75 in the published run) and both powers.
+The final benchmark also tests endpoint weights and structural fallback. The two alpha
 panels cover full-neighbour and Top-k fusion. Alpha is the drug-side weight.
 The winning joint setting is selected independently for each dataset, split
 and method. Tied validation scores follow the search order. The per-seed table

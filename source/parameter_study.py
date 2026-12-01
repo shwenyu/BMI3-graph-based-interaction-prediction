@@ -76,25 +76,29 @@ def parameter_study(output, plot=True):
         fig.savefig(output / f"supplementary_parameters.{ext}", dpi=250)
     plt.close(fig)
 
-    choices = [r for r in selected if r["method"] == "two-sided-topk"]
-    datasets = [d for d in labels if any(r["dataset"] == d for r in choices)]
-    datasets += sorted({r["dataset"] for r in choices}.difference(datasets))
-    fig, axes = plt.subplots(1, len(datasets), figsize=(3.1 * len(datasets), 3.4),
-                             sharey=True, squeeze=False)
-    ticks = sorted({int(r["k"]) for r in trials if r["k"]})
-    for ax, dataset in zip(axes[0], datasets):
-        rows = sorted((r for r in choices if r["dataset"] == dataset), key=lambda r: int(r["seed"]))
-        positions = range(len(rows))
+    # S2 profiles the active rule at interior weights where both sides contribute.
+    active = [r for r in trials if r["neighbor_rule"] == "active" and 0 < float(r["alpha"]) < 1]
+    if not active:
+        return
+    groups = defaultdict(list)
+    for row in active:
+        groups[row["dataset"], int(row["seed"])].append(row)
+    datasets = {d for d, seed in groups}
+    fig, ax = plt.subplots(figsize=(11, 5))
+    for dataset in [d for d in labels if d in datasets] + sorted(datasets.difference(labels)):
+        seeds = sorted(seed for d, seed in groups if d == dataset)
+        best = [max(groups[dataset, seed], key=lambda r: float(r["validation_ap"])) for seed in seeds]
         color, marker = styles.get(dataset, (None, "o"))
-        ax.plot(positions, [int(r["k"]) for r in rows], color=color, marker=marker, linewidth=2)
-        ax.set_xticks(positions, [r["seed"] for r in rows], fontsize=8, rotation=45 if len(rows)>12 else 0)
-        ax.set_yticks(ticks)
-        ax.margins(y=.12)
-        style_panel(ax, labels.get(dataset, dataset))
-    axes[0, 0].set_ylabel("Selected k")
-    fig.supxlabel("Split seed", fontsize=11)
-    fig.suptitle("Neighbour count selected by validation AP", fontsize=16, fontweight="bold")
-    fig.subplots_adjust(left=.085, right=.985, bottom=.20, top=.72, wspace=.14)
+        ax.plot(seeds, [int(r["k"]) for r in best], color=color, marker=marker,
+                linewidth=2.5, markersize=8, label=labels.get(dataset, dataset))
+    ax.set(xlabel="Split seed", ylabel="Selected k", title="Active rule only",
+           xticks=sorted({seed for d, seed in groups}), yticks=sorted({int(r["k"]) for r in active}))
+    low, high = ax.get_ylim()
+    ax.set_ylim(low, high + (high - low) * .18)
+    ax.grid(axis="y", color="#e4e4e4")
+    ax.legend(loc="upper center", frameon=False, ncol=4)
+    fig.suptitle("Neighbour count selected by validation AP", fontsize=20, fontweight="bold")
+    fig.tight_layout()
     for ext in ("png", "pdf"):
         fig.savefig(output / f"supplementary_selected_k.{ext}", dpi=250)
     plt.close(fig)
