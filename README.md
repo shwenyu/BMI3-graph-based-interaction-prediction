@@ -97,3 +97,30 @@ The published [PNG](results/benchmark.png), [PDF](results/benchmark.pdf),
 use the default random edge splits for seeds 42–51 and single-threaded BLAS.
 
 ![Mean benchmark results for seeds 42–51](results/benchmark.png)
+
+## Supplementary figure S1 and parameter selection
+
+[S1 PDF](results/supplementary_parameters.pdf) · [PNG](results/supplementary_parameters.png) · [validation curves](results/parameter_curves.csv) · [selected settings by seed](results/selected_parameters.csv)
+
+S1 uses validation edges only. At each plotted k or alpha, each split contributes
+its best validation AP over the remaining allowed settings. The lines average
+these values over seeds 42–51 for each dataset. The k panel uses active
+neighbours because the structural fallback always uses ten. The two alpha
+panels cover full-neighbour and Top-k fusion. Alpha is the drug-side weight.
+The winning joint setting is selected independently for each dataset, split
+and method. Tied validation scores follow the search order. The per-seed table
+records the rule as well as k, power and alpha. It distinguishes a selected
+active k of ten from a structural rule that fixes k at ten.
+Run the standard benchmark to generate these outputs, or redraw S1 from an
+existing parameters.csv with
+`python source/parameter_study.py --output output/final-edge`.
+
+## Contributions to main
+
+| Source | Submission and contribution used in the integrated version |
+|---|---|
+| Hanyu Shou (shwenyu), Hanyu-Shou branch and PRs #4–5 | Course-style source layout, hidden-edge workflow, original five-method comparison, evaluation and benchmark figure. Integrated the contributions below. The present AI-assisted update adds parameter profiles and per-seed selections. |
+| [#1 Haroldyoung700](https://github.com/shwenyu/BMI3-graph-based-interaction-prediction/pull/1) | Batched matrix voting, three-step interaction paths, and active-neighbour Top-k with similarity powers. These provide a query-specific topology baseline and a tunable neighbour scorer. |
+| [#2 Sentao666](https://github.com/shwenyu/BMI3-graph-based-interaction-prediction/pull/2) | Structural ten-neighbour voting, pair-specific fallback to the available side, and whole-drug or whole-protein holdouts. Validation compares this rule with active-neighbour voting. |
+| [#3 WangWeifan666](https://github.com/shwenyu/BMI3-graph-based-interaction-prediction/pull/3) | Independent workflow exploring cold start, leakage checks and propagation. Its checks informed the held-out-label separation and cold-start diagnostics. The main benchmark uses neighbour voting. |
+| [#6 KangYizheng](https://github.com/shwenyu/BMI3-graph-based-interaction-prediction/pull/6) | Benchmark profiling across holdout fractions and PR curves. The integrated split audit records the realised held-out fraction and positive prevalence among test candidates in experiment.json. The PR identifies its DTI package and tests as existing group work. |

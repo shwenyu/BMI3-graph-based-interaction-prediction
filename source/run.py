@@ -197,6 +197,9 @@ def main(argv=None):
             tuning_seconds = perf_counter() - start
             parameters.extend(dict(**context, **r, selected=r is selected[r["method"]]) for r in trials)
             visible = (train | validation).astype(np.uint8)
+            # Holdout isolation check informed by PR #3.
+            if np.any(visible & test):
+                raise ValueError("Test interactions leaked into the scoring graph")
             scores, durations = score_methods(visible, data, selected, seed, args.timing_repeats)
             cold_drugs, cold_proteins = visible.sum(axis=1) == 0, visible.sum(axis=0) == 0
             for method in METHODS:
@@ -217,6 +220,9 @@ def main(argv=None):
             records.append(dict(**context, selected=selected, tuning_seconds=tuning_seconds,
                 train=int(train.sum()), validation=int(validation.sum()), test=int(test.sum()),
                 background=int((data.interactions == 0).sum()), test_candidates=int(tc.sum()),
+                # Split audit measures adapted from PR #6.
+                realized_test_edge_fraction=float(test.sum() / data.interactions.sum()),
+                test_prevalence=float(test.sum() / tc.sum()),
                 cold_drugs=int(cold_drugs.sum()), cold_proteins=int(cold_proteins.sum()),
                 test_pairs_with_cold_drug=int(test[cold_drugs].sum()),
                 test_pairs_with_cold_protein=int(test[:, cold_proteins].sum()), data=data.audit))
@@ -234,6 +240,8 @@ def main(argv=None):
     for name, rows in (("metrics", metrics), ("summary", aggregate(metrics)),
                        ("parameters", parameters), ("splits", splits), ("per_drug", per_drug)):
         save_csv(args.output / f"{name}.csv", rows)
+    from parameter_study import parameter_study
+    parameter_study(args.output, plot=not args.no_plots)
     if timing:
         save_csv(args.output / "timing.csv", timing)
     if not args.no_predictions:
