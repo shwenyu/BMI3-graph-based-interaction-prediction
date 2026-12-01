@@ -55,8 +55,8 @@ Top-k two-sided voting. The default Top-k method selects one of two rules by
 validation AP. The active-neighbour rule searches k = 5, 10, 20 or 50 and
 similarity powers 1 and 2. The pair-fallback rule uses 10 structural neighbours
 and linear weights. It gives full weight to the sole available side when the
-other endpoint has no visible evidence. Both rules try fusion weights 0.50,
-0.25 and 0.75. `--topk-rule active` and `--topk-rule pair-fallback` run either
+other endpoint has no visible evidence. Both rules try fusion weights 0, 0.25, 0.50, 0.75 and 1. Ties follow the search order
+0.50, 0.25, 0.75, 0, 1. `--topk-rule active` and `--topk-rule pair-fallback` run either
 rule on its own. The neighbour count k controls voting, and the reported top
 10 is taken from the final target ranking for each drug.
 
@@ -98,14 +98,17 @@ use the default random edge splits for seeds 42–51 and single-threaded BLAS.
 
 ![Mean benchmark results for seeds 42–51](results/benchmark.png)
 
-## Supplementary figure S1 and parameter selection
+## Supplementary figures and parameter selection
 
 [S1 PDF](results/supplementary_parameters.pdf) · [PNG](results/supplementary_parameters.png) · [validation curves](results/parameter_curves.csv) · [selected settings by seed](results/selected_parameters.csv)
 
+[S2 selected k by seed (PDF)](results/supplementary_selected_k.pdf) · [PNG](results/supplementary_selected_k.png)
+
 S1 uses validation edges only. At each plotted k or alpha, each split contributes
 its best validation AP over the remaining allowed settings. The lines average
-these values over seeds 42–51 for each dataset. The k panel uses active
-neighbours because the structural fallback always uses ten. The two alpha
+these values over seeds 42–51 for each dataset. The CSV also includes the validation AP profile over k for active neighbours.
+S2 plots the winning k for each seed in a separate panel per dataset, including
+the structural fallback whenever it wins (fixed k = 10). The two alpha
 panels cover full-neighbour and Top-k fusion. Alpha is the drug-side weight.
 The winning joint setting is selected independently for each dataset, split
 and method. Tied validation scores follow the search order. The per-seed table

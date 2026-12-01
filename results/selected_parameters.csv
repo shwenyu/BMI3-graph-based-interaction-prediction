@@ -59,9 +59,9 @@ gpcr,50,two-sided,,1.0,0.5,,0.09921102027105864,True
 gpcr,50,two-sided-topk,5,2.0,0.25,active,0.2334775144007016,True
 gpcr,51,two-sided,,1.0,0.5,,0.1445661126419588,True
 gpcr,51,two-sided-topk,10,2.0,0.5,active,0.2894821327731248,True
-nr,42,two-sided,,1.0,0.75,,0.06293279788070551,True
-nr,42,two-sided-topk,10,1.0,0.75,active,0.19186306589674318,True
-nr,43,two-sided,,1.0,0.75,,0.24361652562422612,True
+nr,42,two-sided,,1.0,1.0,,0.08882462542610413,True
+nr,42,two-sided-topk,20,1.0,1.0,active,0.19987577582828264,True
+nr,43,two-sided,,1.0,1.0,,0.47045668693287734,True
 nr,43,two-sided-topk,10,1.0,0.5,pair-fallback,0.38798293997535394,True
 nr,44,two-sided,,1.0,0.75,,0.17128186021649527,True
 nr,44,two-sided-topk,10,1.0,0.5,pair-fallback,0.396913288162211,True
@@ -75,7 +75,7 @@ nr,48,two-sided,,1.0,0.5,,0.22246106695188578,True
 nr,48,two-sided-topk,5,2.0,0.25,active,0.46174710988571244,True
 nr,49,two-sided,,1.0,0.25,,0.05290831364498497,True
 nr,49,two-sided-topk,5,2.0,0.25,active,0.2378509064931002,True
-nr,50,two-sided,,1.0,0.25,,0.18854567292626526,True
+nr,50,two-sided,,1.0,0.0,,0.19353168153018577,True
 nr,50,two-sided-topk,10,1.0,0.25,pair-fallback,0.4484306543130072,True
-nr,51,two-sided,,1.0,0.75,,0.05625485216057024,True
+nr,51,two-sided,,1.0,1.0,,0.08296789766970084,True
 nr,51,two-sided-topk,10,1.0,0.5,pair-fallback,0.3338092734843886,True

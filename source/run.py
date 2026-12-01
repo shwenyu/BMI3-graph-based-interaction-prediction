@@ -148,7 +148,7 @@ def parse_args(argv=None):
                         default="validation", help="Select the neighbour rule by validation AP or fix it")
     parser.add_argument("--input", type=Path, default=Path("input"))
     parser.add_argument("--output", type=Path, default=Path("output"))
-    parser.add_argument("--alphas", nargs="+", type=float, default=[0.5, 0.25, 0.75])
+    parser.add_argument("--alphas", nargs="+", type=float, default=[0.5, 0.25, 0.75, 0.0, 1.0])
     parser.add_argument("--ks", nargs="+", type=int, default=[5, 10, 20, 50])
     parser.add_argument("--powers", nargs="+", type=float, default=[1., 2.])
     parser.add_argument("--validation-fraction", type=float, default=.1)

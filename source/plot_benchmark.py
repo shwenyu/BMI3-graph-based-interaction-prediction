@@ -59,7 +59,6 @@ def read_results(results):
 
 
 def draw_panel(ax, tables, metric, label, methods, comparisons):
-    from matplotlib.patches import Rectangle
     from matplotlib.ticker import PercentFormatter
 
     datasets = [code for code in DATASETS if code in tables]
@@ -95,6 +94,11 @@ def draw_panel(ax, tables, metric, label, methods, comparisons):
     ax.set_xticks(positions, [DATASETS.get(code, code) for code in datasets], fontsize=10)
     ax.set_xlim(-0.48, len(datasets) - 0.52)
     ax.tick_params(axis="y", labelsize=10)
+    style_panel(ax, label)
+
+
+def style_panel(ax, label):
+    from matplotlib.patches import Rectangle
     ax.grid(axis="y", color="#E4E4E4", linewidth=0.8)
     ax.set_axisbelow(True)
     for spine in ax.spines.values():
