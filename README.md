@@ -30,6 +30,34 @@ python source/run.py --mode drug --seed 42 --output output/drug-holdout
 python source/run.py --mode protein --seed 42 --output output/protein-holdout
 ```
 
+## Reproduce the PyDTI comparison
+
+`source/benchmark_pydti.py` compares Two-sided Top-k with NetLapRLS, WNN-GIP,
+NRLMF and CMF. It imports the four models from a separate, pinned
+[PyDTI checkout](https://github.com/stephenliu0423/PyDTI/tree/96b132d86f5f45e0520b9edbec4a8b87e31db107).
+From the repository root, run the following after installing the dependencies above.
+If you already ran the default benchmark into `output/final-edge`, reuse that directory.
+
+```bash
+git clone https://github.com/stephenliu0423/PyDTI.git ../PyDTI
+git -C ../PyDTI checkout --detach 96b132d86f5f45e0520b9edbec4a8b87e31db107
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python source/run.py --no-plots --no-predictions --output output/final-edge
+python source/benchmark_pydti.py --pydti ../PyDTI --published-run output/final-edge \
+  --output output/pydti-comparison
+```
+
+The comparison verifies the saved splits and reproduces the saved Two-sided
+Top-k metrics before comparing it with the four PyDTI models. All five methods
+score the same test candidates using the same visible interactions and metric
+code. Two-sided Top-k uses its validation-selected parameters. The PyDTI
+models use their original command-line defaults and unit self-similarities.
+
+The new output directory contains `metrics.csv` for each dataset, seed and
+method, `summary.csv` for the across-seed summaries, and `pydti_defaults.json`
+for the baseline settings. The timings cover fitting and scoring for PyDTI,
+and scoring with the saved settings for Two-sided Top-k.
+
 ## From the graph to a ranking
 
 1. `data.py` aligns drug and protein IDs and loads the bipartite adjacency
