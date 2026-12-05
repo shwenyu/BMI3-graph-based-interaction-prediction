@@ -1,0 +1,99 @@
+{
+  "datasets": [
+    "nr"
+  ],
+  "seeds": [
+    42
+  ],
+  "modes": [
+    "random",
+    "drug",
+    "protein"
+  ],
+  "test_fractions": {
+    "random": [
+      0.1
+    ],
+    "drug": [
+      0.2
+    ],
+    "protein": [
+      0.2
+    ]
+  },
+  "validation_fraction": 0.1,
+  "restore_validation": false,
+  "top_n": 10,
+  "methods": [
+    "rwr",
+    "rwr-topk"
+  ],
+  "implementation": "vectorized",
+  "alpha_grid": [
+    0.5,
+    0.25,
+    0.75
+  ],
+  "top_k_grid": [
+    5,
+    10,
+    20
+  ],
+  "q_grid": [
+    1.0,
+    2.0
+  ],
+  "restart_grid": [
+    0.5,
+    0.3,
+    0.7
+  ],
+  "rwr_tolerance": 1e-08,
+  "rwr_max_iterations": 1000,
+  "eta_drug": 1.0,
+  "eta_protein": 1.0,
+  "input": "see input_manifest.json",
+  "output": "current run directory",
+  "protocol": {
+    "validation_fraction": 0.1,
+    "restore_validation": false,
+    "top_n": 10,
+    "implementation": "vectorized",
+    "alpha_grid": [
+      0.5,
+      0.25,
+      0.75
+    ],
+    "top_k_grid": [
+      5,
+      10,
+      20
+    ],
+    "q_grid": [
+      1.0,
+      2.0
+    ],
+    "restart_grid": [
+      0.5,
+      0.3,
+      0.7
+    ],
+    "rwr_tolerance": 1e-08,
+    "rwr_max_iterations": 1000,
+    "eta_drug": 1.0,
+    "eta_protein": 1.0
+  },
+  "source_files": {
+    "data.py": "608ad13c91116b1632d9e368057cfb978b4f63754595b4e10138dea189579dc3",
+    "evaluation.py": "74003b67759a3cd3967036f3de66fdb0b07c5b3ebbc5003e4ae14dd95c449f31",
+    "plot_results.py": "86aa062d5b483d9f177a810aedff447798d0cfd5a9578672f7998d43442fbbdf",
+    "run.py": "bee331f65d4457216d76fc6a932ae291fd84e06ed1988eded786b12656bb7150",
+    "rwr.py": "55c76e60c92414965503fbf1b02b859e833e83e579ca0e96d7ca02d20cf521ab",
+    "scoring.py": "0ecf24e7d18d9fffd21757a0514b8dfadbcdb05567b54bdd20e152787b0f94d5",
+    "split.py": "9c2f216d359251ef3ae873766bc245665ab6129394769cb99f2d7bc0dd887ae6",
+    "summarize_results.py": "53fc729673e8e2675a9258bb99a62f997e15093bc8bdcb35f2160ab356650598"
+  },
+  "input_load_seconds": {
+    "nr": 0.0012097090075258166
+  }
+}

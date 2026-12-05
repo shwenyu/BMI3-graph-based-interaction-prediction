@@ -1,0 +1,114 @@
+{
+  "random": {
+    "parameters": {},
+    "scoring": {}
+  },
+  "target-degree": {
+    "parameters": {},
+    "scoring": {}
+  },
+  "drug-only": {
+    "parameters": {},
+    "scoring": {}
+  },
+  "protein-only": {
+    "parameters": {},
+    "scoring": {}
+  },
+  "two-sided": {
+    "parameters": {
+      "alpha": 0.5,
+      "top_k": null,
+      "q": 1.0,
+      "adaptive": false
+    },
+    "scoring": {
+      "implementation": "vectorized",
+      "adaptive": false,
+      "alpha": 0.5,
+      "top_k": null,
+      "k_drug": null,
+      "k_protein": null,
+      "q": 1.0,
+      "drug_zero_denominators": 0,
+      "protein_zero_denominators": 0,
+      "drug_unavailable_pairs": 892,
+      "protein_unavailable_pairs": 1900,
+      "both_unavailable_pairs": 80,
+      "drug_only_available_pairs": 1820,
+      "protein_only_available_pairs": 812
+    }
+  },
+  "two-sided-topk": {
+    "parameters": {
+      "alpha": 0.25,
+      "top_k": 5,
+      "q": 1.0,
+      "adaptive": false
+    },
+    "scoring": {
+      "implementation": "vectorized",
+      "adaptive": false,
+      "alpha": 0.25,
+      "top_k": 5,
+      "k_drug": 5,
+      "k_protein": 5,
+      "q": 1.0,
+      "drug_zero_denominators": 0,
+      "protein_zero_denominators": 0,
+      "drug_unavailable_pairs": 892,
+      "protein_unavailable_pairs": 1900,
+      "both_unavailable_pairs": 80,
+      "drug_only_available_pairs": 1820,
+      "protein_only_available_pairs": 812
+    }
+  },
+  "two-sided-power": {
+    "parameters": {
+      "alpha": 0.5,
+      "top_k": null,
+      "q": 2.0,
+      "adaptive": false
+    },
+    "scoring": {
+      "implementation": "vectorized",
+      "adaptive": false,
+      "alpha": 0.5,
+      "top_k": null,
+      "k_drug": null,
+      "k_protein": null,
+      "q": 2.0,
+      "drug_zero_denominators": 0,
+      "protein_zero_denominators": 0,
+      "drug_unavailable_pairs": 892,
+      "protein_unavailable_pairs": 1900,
+      "both_unavailable_pairs": 80,
+      "drug_only_available_pairs": 1820,
+      "protein_only_available_pairs": 812
+    }
+  },
+  "adaptive": {
+    "parameters": {
+      "alpha": 0.5,
+      "top_k": null,
+      "q": 1.0,
+      "adaptive": true
+    },
+    "scoring": {
+      "implementation": "vectorized",
+      "adaptive": true,
+      "alpha": 0.5,
+      "top_k": null,
+      "k_drug": null,
+      "k_protein": null,
+      "q": 1.0,
+      "drug_zero_denominators": 0,
+      "protein_zero_denominators": 0,
+      "drug_unavailable_pairs": 892,
+      "protein_unavailable_pairs": 1900,
+      "both_unavailable_pairs": 80,
+      "drug_only_available_pairs": 1820,
+      "protein_only_available_pairs": 812
+    }
+  }
+}

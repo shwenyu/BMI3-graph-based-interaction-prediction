@@ -1,0 +1,22 @@
+method,trial,parameters,validation_ap,converged
+two-sided,0,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": null}",0.3796251863801456,True
+two-sided,1,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": null}",0.34542672345969516,True
+two-sided,2,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": null}",0.28085279550609377,True
+two-sided-topk,0,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": 5}",0.4160759931370547,True
+two-sided-topk,1,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": 10}",0.462000580634257,True
+two-sided-topk,2,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": 20}",0.4829766103208014,True
+two-sided-topk,3,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": 5}",0.4009767957672502,True
+two-sided-topk,4,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": 10}",0.4263323250307409,True
+two-sided-topk,5,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": 20}",0.4215053621505815,True
+two-sided-topk,6,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": 5}",0.18549360768173542,True
+two-sided-topk,7,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": 10}",0.22083449350008952,True
+two-sided-topk,8,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": 20}",0.2435904033817836,True
+two-sided-power,0,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": null}",0.3796251863801456,True
+two-sided-power,1,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 2.0, ""top_k"": null}",0.4548190771107309,True
+two-sided-power,2,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": null}",0.34542672345969516,True
+two-sided-power,3,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 2.0, ""top_k"": null}",0.4104968616434725,True
+two-sided-power,4,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": null}",0.28085279550609377,True
+two-sided-power,5,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 2.0, ""top_k"": null}",0.37150948438428233,True
+adaptive,0,"{""adaptive"": true, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": null}",0.3522583263059951,True
+adaptive,1,"{""adaptive"": true, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": null}",0.3434906064757671,True
+adaptive,2,"{""adaptive"": true, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": null}",0.24834545988795526,True

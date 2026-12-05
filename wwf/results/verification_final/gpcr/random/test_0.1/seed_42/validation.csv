@@ -1,0 +1,22 @@
+method,trial,parameters,validation_ap,converged
+two-sided,0,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": null}",0.11758209899895158,True
+two-sided,1,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": null}",0.09346464125077518,True
+two-sided,2,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": null}",0.08416906875184202,True
+two-sided-topk,0,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": 5}",0.2456024634843161,True
+two-sided-topk,1,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": 10}",0.20348567620376243,True
+two-sided-topk,2,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": 20}",0.16958847068065666,True
+two-sided-topk,3,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": 5}",0.2683363129426959,True
+two-sided-topk,4,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": 10}",0.19741137551816917,True
+two-sided-topk,5,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": 20}",0.1553249584012259,True
+two-sided-topk,6,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": 5}",0.11096686879113045,True
+two-sided-topk,7,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": 10}",0.09363761302806627,True
+two-sided-topk,8,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": 20}",0.07226444824972898,True
+two-sided-power,0,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": null}",0.11758209899895158,True
+two-sided-power,1,"{""adaptive"": false, ""alpha"": 0.5, ""q"": 2.0, ""top_k"": null}",0.22353905834597967,True
+two-sided-power,2,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": null}",0.09346464125077518,True
+two-sided-power,3,"{""adaptive"": false, ""alpha"": 0.25, ""q"": 2.0, ""top_k"": null}",0.1864024415967998,True
+two-sided-power,4,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": null}",0.08416906875184202,True
+two-sided-power,5,"{""adaptive"": false, ""alpha"": 0.75, ""q"": 2.0, ""top_k"": null}",0.13497408934428357,True
+adaptive,0,"{""adaptive"": true, ""alpha"": 0.5, ""q"": 1.0, ""top_k"": null}",0.10243637494425588,True
+adaptive,1,"{""adaptive"": true, ""alpha"": 0.25, ""q"": 1.0, ""top_k"": null}",0.09310936618977314,True
+adaptive,2,"{""adaptive"": true, ""alpha"": 0.75, ""q"": 1.0, ""top_k"": null}",0.04562843372181273,True

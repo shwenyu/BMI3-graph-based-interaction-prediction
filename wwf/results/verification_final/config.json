@@ -1,0 +1,117 @@
+{
+  "datasets": [
+    "nr",
+    "gpcr",
+    "ic",
+    "e"
+  ],
+  "seeds": [
+    42
+  ],
+  "modes": [
+    "random"
+  ],
+  "test_fractions": {
+    "random": [
+      0.1
+    ]
+  },
+  "validation_fraction": 0.1,
+  "restore_validation": false,
+  "top_n": 10,
+  "methods": [
+    "random",
+    "target-degree",
+    "drug-only",
+    "protein-only",
+    "two-sided",
+    "two-sided-topk",
+    "two-sided-power",
+    "adaptive"
+  ],
+  "implementation": "vectorized",
+  "alpha_grid": [
+    0.5,
+    0.25,
+    0.75
+  ],
+  "top_k_grid": [
+    5,
+    10,
+    20
+  ],
+  "q_grid": [
+    1.0,
+    2.0
+  ],
+  "restart_grid": [
+    0.5,
+    0.3,
+    0.7
+  ],
+  "rwr_tolerance": 1e-08,
+  "rwr_max_iterations": 1000,
+  "eta_drug": 1.0,
+  "eta_protein": 1.0,
+  "input": "see input_manifest.json",
+  "output": "current run directory",
+  "protocol": {
+    "validation_fraction": 0.1,
+    "restore_validation": false,
+    "top_n": 10,
+    "implementation": "vectorized",
+    "alpha_grid": [
+      0.5,
+      0.25,
+      0.75
+    ],
+    "top_k_grid": [
+      5,
+      10,
+      20
+    ],
+    "q_grid": [
+      1.0,
+      2.0
+    ],
+    "restart_grid": [
+      0.5,
+      0.3,
+      0.7
+    ],
+    "rwr_tolerance": 1e-08,
+    "rwr_max_iterations": 1000,
+    "eta_drug": 1.0,
+    "eta_protein": 1.0,
+    "k_drug": null,
+    "k_protein": null,
+    "method_order": [
+      "random",
+      "target-degree",
+      "drug-only",
+      "protein-only",
+      "two-sided",
+      "two-sided-topk",
+      "two-sided-power",
+      "adaptive"
+    ],
+    "validation_cache_policy": "shared within one training condition"
+  },
+  "source_files": {
+    "benchmark_efficiency.py": "8ada2e50cf5c8cf75d5390b038b5a34d0694657fca672bba32bc38a0f665077a",
+    "data.py": "728abedfaa7b5ad14f224138df223eba3ca3217c0fad899a5cea6b2e15c195e8",
+    "evaluation.py": "2068d3430718392b534ca729bfff35dd07eb7c07deb46c46d2a87da659050b7d",
+    "plot_results.py": "ebdec86896a0f6a8c63815d4185c68b7310a2cd50d7825c7da4104adeabb3cf4",
+    "run.py": "ab09cb22cba994b34fa451c572bf9900afc3db2d0577ef3afa7c9dd353f2ff3d",
+    "rwr.py": "08588aa620d1dc51bf4895b34a30779db4843e34392e537bb55cb226a444bffa",
+    "scoring.py": "ac3950ee0aeb49b6d2a49c036566abcdaff9ad5f36b082cf12006b39bdd19f45",
+    "split.py": "9c2f216d359251ef3ae873766bc245665ab6129394769cb99f2d7bc0dd887ae6",
+    "summarize_results.py": "226602b84636434bc0878dfa10619851308b339ad26032a69d0e8b0e9b07cec4"
+  },
+  "input_load_seconds": {
+    "nr": 0.001031874999171123,
+    "gpcr": 0.008448249995126389,
+    "ic": 0.01180395801202394,
+    "e": 0.07848733400169294
+  }
+}

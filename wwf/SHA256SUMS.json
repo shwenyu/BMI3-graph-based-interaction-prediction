@@ -1,0 +1,1227 @@
+[
+  {
+    "file": "README.md",
+    "bytes": 16484,
+    "sha256": "ce25db04e93074c9674a0440c4f3e3878caa587be1af7bfebdde731aea55b978"
+  },
+  {
+    "file": "DATA_SOURCES.md",
+    "bytes": 1537,
+    "sha256": "c6b3ac0d58fd2a114d0b0cf740250f847e49b98b2fb876d65a879472eac9862e"
+  },
+  {
+    "file": "requirements.txt",
+    "bytes": 33,
+    "sha256": "35cf8c20f7999ec3cdf7cc07f2793446106de0bd71b614b6f04ff148b4d5ba25"
+  },
+  {
+    "file": "requirements-lock.txt",
+    "bytes": 186,
+    "sha256": "1473b00b56cabee2363985d5adbafb9f763d93f6697fa490cdcca8ef6ec1d054"
+  },
+  {
+    "file": ".gitignore",
+    "bytes": 67,
+    "sha256": "1fab28ec99d5d3e8f66d9897e7fb9950f76b03e0da476a9a5180b09f9fdde8e6"
+  },
+  {
+    "file": "source/benchmark_efficiency.py",
+    "bytes": 9567,
+    "sha256": "8ada2e50cf5c8cf75d5390b038b5a34d0694657fca672bba32bc38a0f665077a"
+  },
+  {
+    "file": "source/data.py",
+    "bytes": 8910,
+    "sha256": "728abedfaa7b5ad14f224138df223eba3ca3217c0fad899a5cea6b2e15c195e8"
+  },
+  {
+    "file": "source/evaluation.py",
+    "bytes": 8371,
+    "sha256": "2068d3430718392b534ca729bfff35dd07eb7c07deb46c46d2a87da659050b7d"
+  },
+  {
+    "file": "source/plot_results.py",
+    "bytes": 5531,
+    "sha256": "ebdec86896a0f6a8c63815d4185c68b7310a2cd50d7825c7da4104adeabb3cf4"
+  },
+  {
+    "file": "source/run.py",
+    "bytes": 23665,
+    "sha256": "ab09cb22cba994b34fa451c572bf9900afc3db2d0577ef3afa7c9dd353f2ff3d"
+  },
+  {
+    "file": "source/rwr.py",
+    "bytes": 5053,
+    "sha256": "08588aa620d1dc51bf4895b34a30779db4843e34392e537bb55cb226a444bffa"
+  },
+  {
+    "file": "source/scoring.py",
+    "bytes": 11472,
+    "sha256": "ac3950ee0aeb49b6d2a49c036566abcdaff9ad5f36b082cf12006b39bdd19f45"
+  },
+  {
+    "file": "source/split.py",
+    "bytes": 5640,
+    "sha256": "9c2f216d359251ef3ae873766bc245665ab6129394769cb99f2d7bc0dd887ae6"
+  },
+  {
+    "file": "source/summarize_results.py",
+    "bytes": 3007,
+    "sha256": "226602b84636434bc0878dfa10619851308b339ad26032a69d0e8b0e9b07cec4"
+  },
+  {
+    "file": "tests/test_cold_start.py",
+    "bytes": 6491,
+    "sha256": "c1d6a4f6ab422091912e97d19dc5129a69592f4df12faf6335877a18f6c0e641"
+  },
+  {
+    "file": "tests/test_data_split.py",
+    "bytes": 11467,
+    "sha256": "46061ae309385e67e0cfb456a24753a8677cf895c26b231667d9baa33b6ab22e"
+  },
+  {
+    "file": "tests/test_efficiency.py",
+    "bytes": 7558,
+    "sha256": "6ce59f54ead649afb1ac4783fc022f27fdc266cd8119959c92ba1705cbf133e3"
+  },
+  {
+    "file": "tests/test_evaluation.py",
+    "bytes": 5581,
+    "sha256": "9117691925cb174ef11f5002f02ebc3b7d29a2f21674edc23195d7a23a07bae8"
+  },
+  {
+    "file": "tests/test_improvements.py",
+    "bytes": 4996,
+    "sha256": "82e5d6483d0e80322152323047432053fa45568662412d29b7f6635184fc9e10"
+  },
+  {
+    "file": "tests/test_leakage.py",
+    "bytes": 9539,
+    "sha256": "b013915b3fe9d1f5131c494fe2e8729503a025fda2a509dbc4ec22be8d8d29dd"
+  },
+  {
+    "file": "tests/test_leakage_independence.py",
+    "bytes": 5845,
+    "sha256": "7e97a95700e6c5a4c7737bab1d1d6305de6df6116f0f30562a2873d6d74adb25"
+  },
+  {
+    "file": "tests/test_scoring.py",
+    "bytes": 15978,
+    "sha256": "d5760c79e821d38a1647cbd0988f3358670c3d2a6fb3952fb972713d16c937cc"
+  },
+  {
+    "file": "tests/test_workflow.py",
+    "bytes": 8194,
+    "sha256": "49d0bf7b26a7e2f71c70cf4536f2a13799db2bd84895d1e042ef69b098ac3979"
+  },
+  {
+    "file": "configs/experiments.json",
+    "bytes": 879,
+    "sha256": "c3db9a3a4d7f23129808db5c290f842f7b21fb15bb9214b2b3008bfe202f6eca"
+  },
+  {
+    "file": "input/INPUT_MANIFEST.json",
+    "bytes": 3801,
+    "sha256": "85d5547bd88648265072a785a544a14f17287977df265139d61eaed795d30a2a"
+  },
+  {
+    "file": "input/bind_orfhsa_drug_e.txt",
+    "bytes": 46907,
+    "sha256": "54287ef4cde5713126187f6a399eccbcfebe4c2aa227b5ff4610a3baeb572e28"
+  },
+  {
+    "file": "input/bind_orfhsa_drug_gpcr.txt",
+    "bytes": 9932,
+    "sha256": "b2e8eab957d9fd82bcfe1df8cbbcdf743c3a8805138de450bea482962aca80fa"
+  },
+  {
+    "file": "input/bind_orfhsa_drug_ic.txt",
+    "bytes": 23676,
+    "sha256": "31166929b5b0837acc1f2553061365731192fc39c1e2916ea8d84874fac96bf4"
+  },
+  {
+    "file": "input/bind_orfhsa_drug_nr.txt",
+    "bytes": 1431,
+    "sha256": "22780b068eb828fe17f447a8ebb71b5ab3c3d0ef3f115163e584575e926d99df"
+  },
+  {
+    "file": "input/e_admat_dgc.txt",
+    "bytes": 599428,
+    "sha256": "bf73f8f0c1a71f9fe92d1e0d8a1065a1122b383532cd47fc73df1cb0d9ba6c10"
+  },
+  {
+    "file": "input/e_simmat_dc.txt",
+    "bytes": 1624549,
+    "sha256": "28105b9570c91b4eac688eaf92db2e4aacb7117bc8665cab527fc5d45cd83606"
+  },
+  {
+    "file": "input/e_simmat_dg.txt",
+    "bytes": 8342867,
+    "sha256": "14816c2bba2193d62f52ab53bd51fe9a490b28e98cf33df392a5da2bf24e5607"
+  },
+  {
+    "file": "input/gpcr_admat_dgc.txt",
+    "bytes": 44686,
+    "sha256": "49b2a8a0139dac3116399618bfefc9d1afcc276ce31b7de4e241d1b6e62ef8ab"
+  },
+  {
+    "file": "input/gpcr_simmat_dc.txt",
+    "bytes": 417709,
+    "sha256": "ba9c1cf096f0f688d1341fec22ebdecb63162005394d3b5ec3e2f2ef3fd40df9"
+  },
+  {
+    "file": "input/gpcr_simmat_dg.txt",
+    "bytes": 167125,
+    "sha256": "c58c4311d2086a6914208ed0914598528ce54ade88eb52b0f737eedcaf5001e4"
+  },
+  {
+    "file": "input/ic_admat_dgc.txt",
+    "bytes": 88816,
+    "sha256": "ac9df3498bc12af5174503e5f1e09ce26a6d78d753861a5eca55425f9f9ae2c9"
+  },
+  {
+    "file": "input/ic_simmat_dc.txt",
+    "bytes": 365986,
+    "sha256": "c1078ca88528d75ddb43d4ed2559391d7d8f5375ec572e6e9112e519d9cdbbf9"
+  },
+  {
+    "file": "input/ic_simmat_dg.txt",
+    "bytes": 790045,
+    "sha256": "e15626145623124ad42a45412c544d5fed5e079003727df784d29ed3ca72efef"
+  },
+  {
+    "file": "input/nr_admat_dgc.txt",
+    "bytes": 3393,
+    "sha256": "74256ec88b415dbdb93735e93797955e82587f3154988e99787a4e604111963b"
+  },
+  {
+    "file": "input/nr_simmat_dc.txt",
+    "bytes": 24957,
+    "sha256": "f80e101f284934b85c5dc7601ecaca2cc86c62a946141b2587f3ac8482c9a7c1"
+  },
+  {
+    "file": "input/nr_simmat_dg.txt",
+    "bytes": 12303,
+    "sha256": "5bf651f310b037320fe5d8aa61dfa15e0d8af4b0fd50c3969201085e64b631e1"
+  },
+  {
+    "file": "results/LEAKAGE_AUDIT.md",
+    "bytes": 1891,
+    "sha256": "b0c7e0c13b699d1164b62db41a17994af23f4619c76630edaaafda0b6be9f268"
+  },
+  {
+    "file": "results/README.md",
+    "bytes": 2072,
+    "sha256": "cac34eb87a05d2790f2931f66ec48cf401b4dd1b6976f53d1f2871adb8f34323"
+  },
+  {
+    "file": "results/SCOPE_AUDIT.md",
+    "bytes": 3417,
+    "sha256": "f8e27798e6cb967cc448dfb339a3740f159d2a9103f3a531fdd7f7fcb600a3a7"
+  },
+  {
+    "file": "results/benchmark/config.json",
+    "bytes": 2294,
+    "sha256": "2c6519e4a78efc73ccc9b48ef5c9c8ec9c0d66d15a41cdb952cc774488a898f8"
+  },
+  {
+    "file": "results/benchmark/data_audit.json",
+    "bytes": 4320,
+    "sha256": "515f0079daac0c25bc306647b935e042e889827249805d48d536279083532866"
+  },
+  {
+    "file": "results/benchmark/environment.json",
+    "bytes": 434,
+    "sha256": "b66e370185c698dd6e9021e5dc31c33c750e1040e1873662e9f2591cb61c1d61"
+  },
+  {
+    "file": "results/benchmark/figures/e_drug_test0.2_0_efficiency.pdf",
+    "bytes": 16261,
+    "sha256": "3b656a1fd8bf190a138deeebe2a6f9c7cb9126ffc6346a6b6d467d482dec73f8"
+  },
+  {
+    "file": "results/benchmark/figures/e_drug_test0.2_0_efficiency.png",
+    "bytes": 95129,
+    "sha256": "d7de1a167670d01dba6f60b69fbee662235c09e32d428b3b91103ea30c3ed5c7"
+  },
+  {
+    "file": "results/benchmark/figures/e_drug_test0.2_0_performance.pdf",
+    "bytes": 22090,
+    "sha256": "dbef3a8336bb2df151892aa59659bd5af56a49afc190c2b214a9baf8f281ce79"
+  },
+  {
+    "file": "results/benchmark/figures/e_drug_test0.2_0_performance.png",
+    "bytes": 178690,
+    "sha256": "d982eab69edd872cda4d316b93fd87da25dfd707bd1ef2a4594ad1c169f443e4"
+  },
+  {
+    "file": "results/benchmark/figures/e_protein_test0.2_1_efficiency.pdf",
+    "bytes": 16273,
+    "sha256": "b52ef3628a19a962c7db693d8c9cea4f2f30ca0ab923cae123bd349a5fe0658e"
+  },
+  {
+    "file": "results/benchmark/figures/e_protein_test0.2_1_efficiency.png",
+    "bytes": 95792,
+    "sha256": "53d3a1e89dddacfe7c1e6ea54610185dfd0996546b9fb405f33bab2ae10ce576"
+  },
+  {
+    "file": "results/benchmark/figures/e_protein_test0.2_1_performance.pdf",
+    "bytes": 21936,
+    "sha256": "ed96fecfab8d7e68eee0511d95d025234d0ecd6f156c28ff161957c65d3e3566"
+  },
+  {
+    "file": "results/benchmark/figures/e_protein_test0.2_1_performance.png",
+    "bytes": 178349,
+    "sha256": "b4042e1b2395cef7d5c3e5e8223369efec7d51a19fde3cb84968630a73fb5d11"
+  },
+  {
+    "file": "results/benchmark/figures/e_random_test0.1_2_efficiency.pdf",
+    "bytes": 16255,
+    "sha256": "e290eeb61c9b296a82e4836f56bf84c6dd1a20781004e59740d99bc7c45e03fe"
+  },
+  {
+    "file": "results/benchmark/figures/e_random_test0.1_2_efficiency.png",
+    "bytes": 95367,
+    "sha256": "0510419a7913a217553ff4bfb9ec29936b932acd5e0721fb95657ec7eb91e758"
+  },
+  {
+    "file": "results/benchmark/figures/e_random_test0.1_2_performance.pdf",
+    "bytes": 22380,
+    "sha256": "3d813336232fe9b872510753fd02b5d74bcfb156f5ef3eef77c33913ef76d624"
+  },
+  {
+    "file": "results/benchmark/figures/e_random_test0.1_2_performance.png",
+    "bytes": 179894,
+    "sha256": "ac354041c61bc13220b49b51029f0d2d0b4399c812a7672169a44fceeac788f1"
+  },
+  {
+    "file": "results/benchmark/figures/e_random_test0.2_3_efficiency.pdf",
+    "bytes": 16255,
+    "sha256": "9b48bbfc7800860894848c0315df475bb3ad1d9289e74f5cf2e6f382e43835f7"
+  },
+  {
+    "file": "results/benchmark/figures/e_random_test0.2_3_efficiency.png",
+    "bytes": 95709,
+    "sha256": "9807fb586dfe0d3472cd20d2cc2b9536d61a2eb1d4eb15c4f3f51edf461394e0"
+  },
+  {
+    "file": "results/benchmark/figures/e_random_test0.2_3_performance.pdf",
+    "bytes": 22292,
+    "sha256": "adf975162531e7cd60a81f8669cc0c9487021b5f024a76bc9249d896883fdb97"
+  },
+  {
+    "file": "results/benchmark/figures/e_random_test0.2_3_performance.png",
+    "bytes": 180079,
+    "sha256": "d67e6cb657aaa98842806ba514179aecbd8a5632ec84e209f5be97a62a323afd"
+  },
+  {
+    "file": "results/benchmark/figures/e_random_test0.3_4_efficiency.pdf",
+    "bytes": 16247,
+    "sha256": "34b740ba65703a2d9de7346cba91ed2ee792b32c5bac435d43ebbc7effc49f06"
+  },
+  {
+    "file": "results/benchmark/figures/e_random_test0.3_4_efficiency.png",
+    "bytes": 95681,
+    "sha256": "73b63772cea0c73ed534e5f72a146ba9e8a25e8d8a2f7dd1534df3d12e0a0a4e"
+  },
+  {
+    "file": "results/benchmark/figures/e_random_test0.3_4_performance.pdf",
+    "bytes": 22762,
+    "sha256": "be7356531c1e5dc59bb1bc9ab7d29680ed57c91b186ec07fd60f8f0eb43481b5"
+  },
+  {
+    "file": "results/benchmark/figures/e_random_test0.3_4_performance.png",
+    "bytes": 180087,
+    "sha256": "5ea8c488ec98c9e2cedc8dc3dc81cc206feb0ea18d7d891453daf12335bcb8fe"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_drug_test0.2_5_efficiency.pdf",
+    "bytes": 17319,
+    "sha256": "cfcccad4acc15bd955df77ac1c97cca69dc1c866c0b13b7028f18ed6e445edd3"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_drug_test0.2_5_efficiency.png",
+    "bytes": 98123,
+    "sha256": "d72850767f55398304a54ada7ee2168b93f8cf8b3bba3ed5a7c0b8ec33d8699b"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_drug_test0.2_5_performance.pdf",
+    "bytes": 22104,
+    "sha256": "592078676fde6a05ae84332ff358dcead7d5982d3358de10abd98d8c59d8d83c"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_drug_test0.2_5_performance.png",
+    "bytes": 180041,
+    "sha256": "d7ddce6c82b7635a94614e8a71796cd8d8afa511c5571be272a07a63bd22b8e1"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_protein_test0.2_6_efficiency.pdf",
+    "bytes": 17337,
+    "sha256": "7b5de6ec0a2e0e0a40b621243d34e8dbce744d034da064639dc06663751c978d"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_protein_test0.2_6_efficiency.png",
+    "bytes": 99990,
+    "sha256": "5928172c4a10d978273db5e5c171095f693006f3fe182b4508cd330a40839a12"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_protein_test0.2_6_performance.pdf",
+    "bytes": 21972,
+    "sha256": "357769c4392173349c9ab279d361d93b7f4255b3e1c8fbc43bc4e700a4fa3b78"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_protein_test0.2_6_performance.png",
+    "bytes": 179366,
+    "sha256": "3a9752809b181fd06914ab0fe951868508e8a413abdd1abdf99f02f034096682"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_random_test0.1_7_efficiency.pdf",
+    "bytes": 17321,
+    "sha256": "619fde6cfe7feffa4297a18dbad5fabc2478d11f2cd24f41f5a40713f2cccb5f"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_random_test0.1_7_efficiency.png",
+    "bytes": 98771,
+    "sha256": "aed177db749416de187f811d88f9ed1b0922dee1f944ee8fbb263d543c8ba930"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_random_test0.1_7_performance.pdf",
+    "bytes": 22287,
+    "sha256": "09c9b7d47e81a9a69af3ecbd2d773b9678df1ebad1053d4a391459b909183efd"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_random_test0.1_7_performance.png",
+    "bytes": 181118,
+    "sha256": "98b6fa2bb51d18687290811e5d22115ff6f60af77c42e1b12a6a5835bbd8be8d"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_random_test0.2_8_efficiency.pdf",
+    "bytes": 17309,
+    "sha256": "483cee6de707fde5a0075e34e0fa878a5dad2e01ff6fd89b637fa27b260ce732"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_random_test0.2_8_efficiency.png",
+    "bytes": 98753,
+    "sha256": "2b9c63c63d132f5054b881e277b7900e0338a69665d4c95f89e986739b2ff03d"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_random_test0.2_8_performance.pdf",
+    "bytes": 22307,
+    "sha256": "e88cf756231af46709158efeb5f9326d22b821b7d346dd9acfdb5b8f718ed7ff"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_random_test0.2_8_performance.png",
+    "bytes": 181554,
+    "sha256": "3b778d6ed4f42ad792c4ef7dd4f208589cb28f7cb5180b37d643d0dc52118dc1"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_random_test0.3_9_efficiency.pdf",
+    "bytes": 17352,
+    "sha256": "7f731a20a378eeac7c00348f3c00bf42ba0231c6a903ddf937e86d89d37e3d4e"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_random_test0.3_9_efficiency.png",
+    "bytes": 100398,
+    "sha256": "fd72264c9450c8400646b749e59db6aecc84c39855065a8dd831a6d7bb217bc2"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_random_test0.3_9_performance.pdf",
+    "bytes": 22754,
+    "sha256": "d6733ac8e425e875935457e117ec3089017a0422c4146eb2d80fab8e3cfa4044"
+  },
+  {
+    "file": "results/benchmark/figures/gpcr_random_test0.3_9_performance.png",
+    "bytes": 181659,
+    "sha256": "08873a0833e9f8c7c7876f2abbf19a0989bb19c14932fde4ad03b5129041e268"
+  },
+  {
+    "file": "results/benchmark/figures/ic_drug_test0.2_10_efficiency.pdf",
+    "bytes": 16517,
+    "sha256": "38fabd5084d833ba55aee57c447debae087afdb0ba836a4ea5fc0b018927417e"
+  },
+  {
+    "file": "results/benchmark/figures/ic_drug_test0.2_10_efficiency.png",
+    "bytes": 93284,
+    "sha256": "9b71c2f43272a2f2519798df28b3f56261c417417d1bf277f86300d93d5ed4f9"
+  },
+  {
+    "file": "results/benchmark/figures/ic_drug_test0.2_10_performance.pdf",
+    "bytes": 22093,
+    "sha256": "d5680cbd587010c4f5c8932c86225dca5c806f91633887ea2c938883d7e18d5a"
+  },
+  {
+    "file": "results/benchmark/figures/ic_drug_test0.2_10_performance.png",
+    "bytes": 179258,
+    "sha256": "3a1135c401d80f0b72ceeba299dc95e336852068f48fead1fa33ac6425017a61"
+  },
+  {
+    "file": "results/benchmark/figures/ic_protein_test0.2_11_efficiency.pdf",
+    "bytes": 16533,
+    "sha256": "1d55513f112a08c1745cfbe82a7e1a3650e1aaeb3d726fe291113052fe705f01"
+  },
+  {
+    "file": "results/benchmark/figures/ic_protein_test0.2_11_efficiency.png",
+    "bytes": 93367,
+    "sha256": "4062f6871f9526cfae3ee3bf1fe6afe156d6c450954e071a587118335ad61a53"
+  },
+  {
+    "file": "results/benchmark/figures/ic_protein_test0.2_11_performance.pdf",
+    "bytes": 21965,
+    "sha256": "fde8c8349080b95493b49764c6e75960339c40630a3b98c11690669ae0b24c75"
+  },
+  {
+    "file": "results/benchmark/figures/ic_protein_test0.2_11_performance.png",
+    "bytes": 178587,
+    "sha256": "f3d158e82de539d16fec19b306cc0eb31a41a8d6db06be19ee14582737554d94"
+  },
+  {
+    "file": "results/benchmark/figures/ic_random_test0.1_12_efficiency.pdf",
+    "bytes": 16521,
+    "sha256": "f42add85438ec3dd041fc1d8ff10667f00078c23d4d101f7054be35928b75bef"
+  },
+  {
+    "file": "results/benchmark/figures/ic_random_test0.1_12_efficiency.png",
+    "bytes": 93568,
+    "sha256": "df95cedf02fe1f0f06259f8f3f08fa6f7dce213f471a9cc09b6e18a9b9dcc2ae"
+  },
+  {
+    "file": "results/benchmark/figures/ic_random_test0.1_12_performance.pdf",
+    "bytes": 22369,
+    "sha256": "042d200c4ccf1bab84c336efa58903bfc9acf8b2703300cb579c801e26555f7c"
+  },
+  {
+    "file": "results/benchmark/figures/ic_random_test0.1_12_performance.png",
+    "bytes": 180460,
+    "sha256": "d76339e0604cd205a4b7a392e1764044719d2b6212c0d6fdd837f7fd519d96ca"
+  },
+  {
+    "file": "results/benchmark/figures/ic_random_test0.2_13_efficiency.pdf",
+    "bytes": 16518,
+    "sha256": "eef72ee94bbd6bbe561053fc88037e17ea39f89685d4a0af49d3e67fb7db8f21"
+  },
+  {
+    "file": "results/benchmark/figures/ic_random_test0.2_13_efficiency.png",
+    "bytes": 93965,
+    "sha256": "2fef5b0df15d1805b97ac901a5e19753ae0f31be29042feebe94c8054f6bcc8a"
+  },
+  {
+    "file": "results/benchmark/figures/ic_random_test0.2_13_performance.pdf",
+    "bytes": 22310,
+    "sha256": "0323567fc500e350b661dfe12b5b6c64cb3b7888e6756d74e838a8b65779117b"
+  },
+  {
+    "file": "results/benchmark/figures/ic_random_test0.2_13_performance.png",
+    "bytes": 180522,
+    "sha256": "fbdc00d036d90e72b933144dde3b72f82c735a362243318ac992ceddffd8205c"
+  },
+  {
+    "file": "results/benchmark/figures/ic_random_test0.3_14_efficiency.pdf",
+    "bytes": 16966,
+    "sha256": "d75c94f68e832e28b60a2898418fad24f8393cb863272a249d1db0efcab40a2a"
+  },
+  {
+    "file": "results/benchmark/figures/ic_random_test0.3_14_efficiency.png",
+    "bytes": 93889,
+    "sha256": "4641251082754418afbc06a52a0a97ed460201c36fd994bf182002b45ccb3731"
+  },
+  {
+    "file": "results/benchmark/figures/ic_random_test0.3_14_performance.pdf",
+    "bytes": 22769,
+    "sha256": "f78cd6237c3c3ca3ed8b70621564db902aac6f3736c5ee015e9390403dcad643"
+  },
+  {
+    "file": "results/benchmark/figures/ic_random_test0.3_14_performance.png",
+    "bytes": 180185,
+    "sha256": "31003505bdbca21b14a5dcb7831eb88e11d7e02131cd642315386409d29958f8"
+  },
+  {
+    "file": "results/benchmark/figures/nr_drug_test0.2_15_efficiency.pdf",
+    "bytes": 16252,
+    "sha256": "3dae43780dd9abbfc93b1d4e5ce92d1b9adbe885eac277c0c49caadfd2342095"
+  },
+  {
+    "file": "results/benchmark/figures/nr_drug_test0.2_15_efficiency.png",
+    "bytes": 99087,
+    "sha256": "4268d43300e37274adfd9a4544a25946b77c041df46574e41df6b5316b914b50"
+  },
+  {
+    "file": "results/benchmark/figures/nr_drug_test0.2_15_performance.pdf",
+    "bytes": 22101,
+    "sha256": "8a495c36f6e1152ce173a9ca4fc7633062984c6ba46c381cf9858061922f1011"
+  },
+  {
+    "file": "results/benchmark/figures/nr_drug_test0.2_15_performance.png",
+    "bytes": 179470,
+    "sha256": "02716c356bb24c4cf939e18f22e3848488488fd937d1d8d5e794027a4c49edd8"
+  },
+  {
+    "file": "results/benchmark/figures/nr_protein_test0.2_16_efficiency.pdf",
+    "bytes": 16262,
+    "sha256": "8b4585395b47b78bee52cce33a076b1fa0c814f998b9536d4aca8d358bc217b1"
+  },
+  {
+    "file": "results/benchmark/figures/nr_protein_test0.2_16_efficiency.png",
+    "bytes": 99278,
+    "sha256": "51473af947a301964ddf9b26aac83f36770c71236fd6777923312420019bf650"
+  },
+  {
+    "file": "results/benchmark/figures/nr_protein_test0.2_16_performance.pdf",
+    "bytes": 21680,
+    "sha256": "96ad8e83a0bc1a60fcdbc05ef5d73b28501dc2cd2106be9acd7177a6c300b991"
+  },
+  {
+    "file": "results/benchmark/figures/nr_protein_test0.2_16_performance.png",
+    "bytes": 177785,
+    "sha256": "cb75eff41e5acef7827eb04bf2eaaf568d6f8c92d2332133f6f788b428e4e13f"
+  },
+  {
+    "file": "results/benchmark/figures/nr_random_test0.1_17_efficiency.pdf",
+    "bytes": 16247,
+    "sha256": "d8c78eb1f9170ff66b64e2fd930f8b525cf25bc1a6310e58e686b1d17bd27f54"
+  },
+  {
+    "file": "results/benchmark/figures/nr_random_test0.1_17_efficiency.png",
+    "bytes": 99250,
+    "sha256": "16ce51256b7a56208d1b935e376b9a1c76a472b23016983e0c68a4ef236cdf1c"
+  },
+  {
+    "file": "results/benchmark/figures/nr_random_test0.1_17_performance.pdf",
+    "bytes": 22303,
+    "sha256": "342f391d1513b365a64a62572c395cf2e550d7c1528ae774886ce77c0710bc52"
+  },
+  {
+    "file": "results/benchmark/figures/nr_random_test0.1_17_performance.png",
+    "bytes": 180184,
+    "sha256": "0671c28d518e7683b7e1ea8a1937a75b69c6572302171c8964e9466827f952f0"
+  },
+  {
+    "file": "results/benchmark/figures/nr_random_test0.2_18_efficiency.pdf",
+    "bytes": 16255,
+    "sha256": "59d91cce4b71dd342cc2292d9b50aa1095cfcbc7ce4c828b9b161084f1d97059"
+  },
+  {
+    "file": "results/benchmark/figures/nr_random_test0.2_18_efficiency.png",
+    "bytes": 99195,
+    "sha256": "df4c58defc73501ece70483d0f15fe4f78c33668beb435763d2ffbf2f617002a"
+  },
+  {
+    "file": "results/benchmark/figures/nr_random_test0.2_18_performance.pdf",
+    "bytes": 22282,
+    "sha256": "c70a0befe569e7c5a290c7666e854867fff352a91f8e83a8ccfc52210bfb2c6e"
+  },
+  {
+    "file": "results/benchmark/figures/nr_random_test0.2_18_performance.png",
+    "bytes": 180590,
+    "sha256": "4cd79ebbf243380278336ccd88c558fe5b4fc31a3f3a683be8e6c4d2e5fb4b1e"
+  },
+  {
+    "file": "results/benchmark/figures/nr_random_test0.3_19_efficiency.pdf",
+    "bytes": 16718,
+    "sha256": "7d5c8ea0d39094e50ecdba9f1add8f584f95876e25ba5bcca808abb5e72368ee"
+  },
+  {
+    "file": "results/benchmark/figures/nr_random_test0.3_19_efficiency.png",
+    "bytes": 98960,
+    "sha256": "6976a864817d4567c83d4aa1f5702f26644f1f05bd775075213174fad576e038"
+  },
+  {
+    "file": "results/benchmark/figures/nr_random_test0.3_19_performance.pdf",
+    "bytes": 22731,
+    "sha256": "977dc980a1a088f686ed83f040ed96deb9341a06e09761bf753c75b9e0f601e2"
+  },
+  {
+    "file": "results/benchmark/figures/nr_random_test0.3_19_performance.png",
+    "bytes": 180328,
+    "sha256": "18943f6344757dd9b3315c5ecd6465874ee21d2c89c294d5bef5953388dfe770"
+  },
+  {
+    "file": "results/benchmark/input_manifest.json",
+    "bytes": 2530,
+    "sha256": "11c3b666c0c7691b8c8be4c160aefb225480279dbb324e0b172a4332b72ce75b"
+  },
+  {
+    "file": "results/benchmark/metrics.csv",
+    "bytes": 395433,
+    "sha256": "6cf57d1bfb07521624a3899b5c186169e34e28c9eaed28eb9dcb75b67f8fef3a"
+  },
+  {
+    "file": "results/benchmark/status.json",
+    "bytes": 70,
+    "sha256": "b722a9e5946d96c015d10fa7776e03ac797e5447387414916cea5e5a86356260"
+  },
+  {
+    "file": "results/benchmark/summary.csv",
+    "bytes": 94105,
+    "sha256": "0eeca3a5e1f61cb849d5f3e19e721772afc2d1a9e95b540437125b935e4aff8b"
+  },
+  {
+    "file": "results/efficiency_comparison/config.json",
+    "bytes": 4322,
+    "sha256": "7493182528e57330ddc33dafaf8968c66d0d31d04365868acfbccef72a0e024d"
+  },
+  {
+    "file": "results/efficiency_comparison/metrics.csv",
+    "bytes": 1778,
+    "sha256": "0e943cf8b712ae9f618f6fceae521b39fe9b507684cc0e72028ab963e2f8b0e3"
+  },
+  {
+    "file": "results/efficiency_comparison/repetitions.csv",
+    "bytes": 1563,
+    "sha256": "b702aaeae7d4ef228c308e78987c6284c2a68b0995ed2d9bb015a338f8261995"
+  },
+  {
+    "file": "results/efficiency_comparison/status.json",
+    "bytes": 66,
+    "sha256": "79de0d6ce171b0cbce6d66c7e9e0bb13ab25b45fa03ada6ee3dfe6de0f144138"
+  },
+  {
+    "file": "results/efficiency_comparison/summary.json",
+    "bytes": 1636,
+    "sha256": "3786002481c4d1f8634663e9e58aecde947f92a1ad911d38e7301a9efcf336e1"
+  },
+  {
+    "file": "results/rwr_check/config.json",
+    "bytes": 1995,
+    "sha256": "d62c15b382a374837d2f5632afce1953b943d180034cc3f10316230b945663ba"
+  },
+  {
+    "file": "results/rwr_check/data_audit.json",
+    "bytes": 1086,
+    "sha256": "ce5c27c062cf200c1e5d80356c3ead55c82f25b141b874ef7ee70942939632b9"
+  },
+  {
+    "file": "results/rwr_check/environment.json",
+    "bytes": 434,
+    "sha256": "b66e370185c698dd6e9021e5dc31c33c750e1040e1873662e9f2591cb61c1d61"
+  },
+  {
+    "file": "results/rwr_check/figures/curves_nr_drug_test_0.2_seed_42.pdf",
+    "bytes": 15807,
+    "sha256": "73e67c2e39b9e44bced84092dcf8d0b2519eb0eba2374128d768f06659fa6606"
+  },
+  {
+    "file": "results/rwr_check/figures/curves_nr_drug_test_0.2_seed_42.png",
+    "bytes": 80486,
+    "sha256": "766286c989f5d12ace86021faca36dd1e065ab9283c9af251fa9db69297078e7"
+  },
+  {
+    "file": "results/rwr_check/figures/curves_nr_protein_test_0.2_seed_42.pdf",
+    "bytes": 15076,
+    "sha256": "3f4d7146d38fbcee907ba2412ee95ddabdd9c2b7198a7436d74214d95eb10b24"
+  },
+  {
+    "file": "results/rwr_check/figures/curves_nr_protein_test_0.2_seed_42.png",
+    "bytes": 78219,
+    "sha256": "5e3ebffc0bcf08ab497aebb32aeb290120fd6e1d7f2fce330213a03051c5ce20"
+  },
+  {
+    "file": "results/rwr_check/figures/curves_nr_random_test_0.1_seed_42.pdf",
+    "bytes": 15606,
+    "sha256": "e724ec64b3732e734f0a8e7e27649910f0835f909b534cfce13105a83b6a96de"
+  },
+  {
+    "file": "results/rwr_check/figures/curves_nr_random_test_0.1_seed_42.png",
+    "bytes": 78673,
+    "sha256": "fa8329e538efffa280ba78c73784c407b393497a1c1a8e94f2659c9284d3c806"
+  },
+  {
+    "file": "results/rwr_check/figures/nr_drug_test0.2_0_efficiency.pdf",
+    "bytes": 14780,
+    "sha256": "d2cc6a2161560dad3fbd5bb6e535da240d46aabaa7a720089d51af16d0a0f6b3"
+  },
+  {
+    "file": "results/rwr_check/figures/nr_drug_test0.2_0_efficiency.png",
+    "bytes": 57129,
+    "sha256": "ff0132a5e52f9fda7f4557c90c61e1cb1c338baef167dea8a9b562054a602dc8"
+  },
+  {
+    "file": "results/rwr_check/figures/nr_drug_test0.2_0_performance.pdf",
+    "bytes": 18098,
+    "sha256": "54b221d5849f2188f3d81afac0ee21d802977a53f761c9a6d545aa535147750e"
+  },
+  {
+    "file": "results/rwr_check/figures/nr_drug_test0.2_0_performance.png",
+    "bytes": 95421,
+    "sha256": "d01eb2e9cfb6d7736026285e45c936ea130bd80ecb62ef7efc00d5083fccbb9e"
+  },
+  {
+    "file": "results/rwr_check/figures/nr_protein_test0.2_1_efficiency.pdf",
+    "bytes": 13972,
+    "sha256": "4c42f065c8e17f9caefa2abc6858c2155105850dd23591baa258ea23a008a4d2"
+  },
+  {
+    "file": "results/rwr_check/figures/nr_protein_test0.2_1_efficiency.png",
+    "bytes": 54148,
+    "sha256": "2b54ba74b682c52045ea3d487c7ec0a5586ea68cc04062f9c80cfb8dad11a4db"
+  },
+  {
+    "file": "results/rwr_check/figures/nr_protein_test0.2_1_performance.pdf",
+    "bytes": 17863,
+    "sha256": "78f68e5f83b9eaaad035dd157d39bb7cec8b52673eba3e807c1d820c312812fc"
+  },
+  {
+    "file": "results/rwr_check/figures/nr_protein_test0.2_1_performance.png",
+    "bytes": 96369,
+    "sha256": "ff098a7e322fcfc366b58ed47459f1e954ccca36a42a9d441f1e26b66af335c7"
+  },
+  {
+    "file": "results/rwr_check/figures/nr_random_test0.1_2_efficiency.pdf",
+    "bytes": 13973,
+    "sha256": "64fc8712aff41a98f6b38f40b513c0be6b40abc9c69d8a04fad53d58cfc194c4"
+  },
+  {
+    "file": "results/rwr_check/figures/nr_random_test0.1_2_efficiency.png",
+    "bytes": 53863,
+    "sha256": "82a4c9ad3059767bb9c95f651d6b5b1f63b069e82d6c09872db2390eb0bae3fe"
+  },
+  {
+    "file": "results/rwr_check/figures/nr_random_test0.1_2_performance.pdf",
+    "bytes": 17805,
+    "sha256": "3abab3a45a5d9b5afaba405b316f5555dd4a57ca3855b5d29c377471b5443896"
+  },
+  {
+    "file": "results/rwr_check/figures/nr_random_test0.1_2_performance.png",
+    "bytes": 95282,
+    "sha256": "83f05418a3a6a774b3ca4a4a52d0d43121b4847c08cf6ad6570df2f2f40181a7"
+  },
+  {
+    "file": "results/rwr_check/input_manifest.json",
+    "bytes": 630,
+    "sha256": "2767a78affd28f6039f6b0679da4f563a39da1a6e3fb9794d2719066cf094cc2"
+  },
+  {
+    "file": "results/rwr_check/metrics.csv",
+    "bytes": 3279,
+    "sha256": "26943b248c57ddb1be67bec9e6b30c03e91066ff317f8d04d599c096cd5fe170"
+  },
+  {
+    "file": "results/rwr_check/status.json",
+    "bytes": 66,
+    "sha256": "1debfe31f2fa1b6601840666df7a11c4c0a8366b39c58d6c1bcc3157ec032a27"
+  },
+  {
+    "file": "results/rwr_check/summary.csv",
+    "bytes": 3099,
+    "sha256": "75883ae164c23eb50061c8c3ca4bff7da319b3b141497eab63d920e4754d16d2"
+  },
+  {
+    "file": "results/test_results.txt",
+    "bytes": 11961,
+    "sha256": "46d2d865a7f335084cc890d7c2b7777d7d082c538a1191a0bbcf57a3b398d184"
+  },
+  {
+    "file": "results/verification_final/config.json",
+    "bytes": 2558,
+    "sha256": "03f4f0dd1d44027e6c37c5686767c8ec6189266bf600ad18779d7384added033"
+  },
+  {
+    "file": "results/verification_final/data_audit.json",
+    "bytes": 4320,
+    "sha256": "515f0079daac0c25bc306647b935e042e889827249805d48d536279083532866"
+  },
+  {
+    "file": "results/verification_final/e/random/test_0.1/seed_42/method_info.json",
+    "bytes": 2649,
+    "sha256": "f8cd7d2d78369afe618ccbaad4bb3f25ed34431725bdfea6d8bf6ab2d5ec5cec"
+  },
+  {
+    "file": "results/verification_final/e/random/test_0.1/seed_42/metrics.csv",
+    "bytes": 4615,
+    "sha256": "16049ce0f8d01da4cc94731e41e2079c4f4badb377d8c08a143c345f516ec34f"
+  },
+  {
+    "file": "results/verification_final/e/random/test_0.1/seed_42/per_drug.csv",
+    "bytes": 162614,
+    "sha256": "b22f919de7bd02db00d3328144d38744523d82b501a7475ddd67c432da79b998"
+  },
+  {
+    "file": "results/verification_final/e/random/test_0.1/seed_42/split_details.json",
+    "bytes": 552,
+    "sha256": "ccef6fe7c844b37a983c7cde56ed08d77499871980bf614655eb8a82310424cd"
+  },
+  {
+    "file": "results/verification_final/e/random/test_0.1/seed_42/subgroup_metrics.csv",
+    "bytes": 12546,
+    "sha256": "95c5f8965f109c834fae74d9d6e594433e106c574b291c26ec619411a190757d"
+  },
+  {
+    "file": "results/verification_final/e/random/test_0.1/seed_42/top_candidates.csv",
+    "bytes": 3930261,
+    "sha256": "7b6477ce75f4837516a6f1cd7c4027d8f7ac68b7c8aa9675908c7387c2d31d8c"
+  },
+  {
+    "file": "results/verification_final/e/random/test_0.1/seed_42/validation.csv",
+    "bytes": 2343,
+    "sha256": "c0d260afe9819795b1e370c086faedf221b4c2e192444a41e1560124e14dc3f3"
+  },
+  {
+    "file": "results/verification_final/e/random/test_0.1/seed_42/validation_cache.json",
+    "bytes": 59,
+    "sha256": "21756d5f9d3cbf083625e4c8012b35fd9302d0ac2a6b96c44d115e358e655292"
+  },
+  {
+    "file": "results/verification_final/environment.json",
+    "bytes": 434,
+    "sha256": "f15ba75b229215cfaad09e09499791148c664bee47beee08e1cd1fb02edb020b"
+  },
+  {
+    "file": "results/verification_final/gpcr/random/test_0.1/seed_42/method_info.json",
+    "bytes": 2613,
+    "sha256": "5097d8f400aeacbfce9b772d689a066a5ba5ba4e585d9d486125bec32a14847d"
+  },
+  {
+    "file": "results/verification_final/gpcr/random/test_0.1/seed_42/metrics.csv",
+    "bytes": 4549,
+    "sha256": "f38f34bb48d589d9bf18cd8b12f037e8c13f9901b693b327f075a5c062c3b8c3"
+  },
+  {
+    "file": "results/verification_final/gpcr/random/test_0.1/seed_42/per_drug.csv",
+    "bytes": 78398,
+    "sha256": "2a201481b0f006015a812e414aa291e3678712061d481d9cc0db163be31634e9"
+  },
+  {
+    "file": "results/verification_final/gpcr/random/test_0.1/seed_42/split_details.json",
+    "bytes": 545,
+    "sha256": "58e15b957eaaa517fefdefb1242113428fa52b8d773583f4bf95e0ce82faad60"
+  },
+  {
+    "file": "results/verification_final/gpcr/random/test_0.1/seed_42/subgroup_metrics.csv",
+    "bytes": 12364,
+    "sha256": "783e78b6c3c1063a908acccde3e48a2d6863fb2a47810198df98bff800414fef"
+  },
+  {
+    "file": "results/verification_final/gpcr/random/test_0.1/seed_42/top_candidates.csv",
+    "bytes": 1945206,
+    "sha256": "b1becb0f990d4e1655594108cbe59f13d9fd7926a1d7e90f96dccdcf49c922f6"
+  },
+  {
+    "file": "results/verification_final/gpcr/random/test_0.1/seed_42/validation.csv",
+    "bytes": 2360,
+    "sha256": "e028c607144f675abbe699a04c40530b40816af4e549ab98764c165de3b70092"
+  },
+  {
+    "file": "results/verification_final/gpcr/random/test_0.1/seed_42/validation_cache.json",
+    "bytes": 59,
+    "sha256": "21756d5f9d3cbf083625e4c8012b35fd9302d0ac2a6b96c44d115e358e655292"
+  },
+  {
+    "file": "results/verification_final/ic/random/test_0.1/seed_42/method_info.json",
+    "bytes": 2627,
+    "sha256": "df985642742a8af41511e79c6f1b8edbda9c2c688810fbdbe2426fc7ae786271"
+  },
+  {
+    "file": "results/verification_final/ic/random/test_0.1/seed_42/metrics.csv",
+    "bytes": 4622,
+    "sha256": "8444b6e85534f7ca3a824289ba82d3a4f311448f913c830136b625cbe4a473af"
+  },
+  {
+    "file": "results/verification_final/ic/random/test_0.1/seed_42/per_drug.csv",
+    "bytes": 76904,
+    "sha256": "542dde04280d319f390f44d8150c7ef5d46c5a93e2c2556dfe3415c7ad3ab75f"
+  },
+  {
+    "file": "results/verification_final/ic/random/test_0.1/seed_42/split_details.json",
+    "bytes": 548,
+    "sha256": "4f0147efd10dc6e2053e078f6f82f4873959089c714172f139f6aa6e545c1b88"
+  },
+  {
+    "file": "results/verification_final/ic/random/test_0.1/seed_42/subgroup_metrics.csv",
+    "bytes": 12589,
+    "sha256": "68ddef030e47fdebe2fb6dc382a62870c2121a5aba7ddf84c9e3d161b998788e"
+  },
+  {
+    "file": "results/verification_final/ic/random/test_0.1/seed_42/top_candidates.csv",
+    "bytes": 1853532,
+    "sha256": "bebd1772e464fb4b4faafc750437f45b2fdbd7aa7b2750526e36d86ff2319d02"
+  },
+  {
+    "file": "results/verification_final/ic/random/test_0.1/seed_42/validation.csv",
+    "bytes": 2350,
+    "sha256": "d82331de401bd07fd10fb34043c11e031592de01884fc3e6c86d2dd341e0b72c"
+  },
+  {
+    "file": "results/verification_final/ic/random/test_0.1/seed_42/validation_cache.json",
+    "bytes": 59,
+    "sha256": "21756d5f9d3cbf083625e4c8012b35fd9302d0ac2a6b96c44d115e358e655292"
+  },
+  {
+    "file": "results/verification_final/input_manifest.json",
+    "bytes": 2530,
+    "sha256": "11c3b666c0c7691b8c8be4c160aefb225480279dbb324e0b172a4332b72ce75b"
+  },
+  {
+    "file": "results/verification_final/metrics.csv",
+    "bytes": 16995,
+    "sha256": "c3706ebe162e926e11ddc146ce2bb75b4118ef5892a09ea58f7aade3457012d8"
+  },
+  {
+    "file": "results/verification_final/nr/random/test_0.1/seed_42/method_info.json",
+    "bytes": 2595,
+    "sha256": "8f084932f557df0100f53fbf0b5515522bcb4ccb0de32578fb5257c7ffcc972d"
+  },
+  {
+    "file": "results/verification_final/nr/random/test_0.1/seed_42/metrics.csv",
+    "bytes": 4556,
+    "sha256": "7710cff77b57dd37f42a7e1a84c2818b1689d2c643e8f8fb7658626a81293648"
+  },
+  {
+    "file": "results/verification_final/nr/random/test_0.1/seed_42/per_drug.csv",
+    "bytes": 18635,
+    "sha256": "81bccf89eeabaf4d2739156b7374b4f0ef159dc249867298de79a9b58b45c5dd"
+  },
+  {
+    "file": "results/verification_final/nr/random/test_0.1/seed_42/split_details.json",
+    "bytes": 522,
+    "sha256": "8f70b890720e7ed2630d67c8d393725847dccf712c6bb5f256830464495b2741"
+  },
+  {
+    "file": "results/verification_final/nr/random/test_0.1/seed_42/subgroup_metrics.csv",
+    "bytes": 11346,
+    "sha256": "263817325a5255908153ca9cfd6551931719e5cc71e5d4d2d79941362f94e570"
+  },
+  {
+    "file": "results/verification_final/nr/random/test_0.1/seed_42/top_candidates.csv",
+    "bytes": 461452,
+    "sha256": "a4f9a164164739c673e08be267f2ea4c27216214687840331196f61be03e376c"
+  },
+  {
+    "file": "results/verification_final/nr/random/test_0.1/seed_42/validation.csv",
+    "bytes": 2347,
+    "sha256": "20bf184b7cbb132ee64db603e8c308c8da5fab306f8d70cad35f206a5ccd4acf"
+  },
+  {
+    "file": "results/verification_final/nr/random/test_0.1/seed_42/validation_cache.json",
+    "bytes": 59,
+    "sha256": "21756d5f9d3cbf083625e4c8012b35fd9302d0ac2a6b96c44d115e358e655292"
+  },
+  {
+    "file": "results/verification_final/status.json",
+    "bytes": 67,
+    "sha256": "1eb61d69d7937e5d29fa2054e7d34751baaef8d78bcd27c48a8916071ffc4040"
+  },
+  {
+    "file": "results/verification_final/subgroup_metrics.csv",
+    "bytes": 47798,
+    "sha256": "77e254d50bb7f4526ce586fc0ee47139a8cb6d34d9c11c7e237e91e528f9ef69"
+  },
+  {
+    "file": "results/verification_final/subgroup_summary.csv",
+    "bytes": 42560,
+    "sha256": "713d7d783ea20c1e4ce2c9bf9b4727c7f9a5d6f1471fe5a94fa70667491b0ce7"
+  },
+  {
+    "file": "results/verification_final/summary.csv",
+    "bytes": 14436,
+    "sha256": "4db39efc5d22fbcf6b08a1c88752bf1e7a54de93cae9937cb4fd88ad3af4bbb0"
+  },
+  {
+    "file": "results/verification_improved/config.json",
+    "bytes": 2294,
+    "sha256": "5e17f96d648495632916318312193acf99a21b0a6fe897535ad5c1db0babe61c"
+  },
+  {
+    "file": "results/verification_improved/data_audit.json",
+    "bytes": 4320,
+    "sha256": "515f0079daac0c25bc306647b935e042e889827249805d48d536279083532866"
+  },
+  {
+    "file": "results/verification_improved/e/random/test_0.1/seed_42/method_info.json",
+    "bytes": 2649,
+    "sha256": "f8cd7d2d78369afe618ccbaad4bb3f25ed34431725bdfea6d8bf6ab2d5ec5cec"
+  },
+  {
+    "file": "results/verification_improved/e/random/test_0.1/seed_42/metrics.csv",
+    "bytes": 4605,
+    "sha256": "f3dce8299ca83b55fc8f57477de1a9601c1f7692461683ecd1489d50336718c4"
+  },
+  {
+    "file": "results/verification_improved/e/random/test_0.1/seed_42/per_drug.csv",
+    "bytes": 162614,
+    "sha256": "b22f919de7bd02db00d3328144d38744523d82b501a7475ddd67c432da79b998"
+  },
+  {
+    "file": "results/verification_improved/e/random/test_0.1/seed_42/split_details.json",
+    "bytes": 552,
+    "sha256": "ccef6fe7c844b37a983c7cde56ed08d77499871980bf614655eb8a82310424cd"
+  },
+  {
+    "file": "results/verification_improved/e/random/test_0.1/seed_42/subgroup_metrics.csv",
+    "bytes": 12546,
+    "sha256": "3465d9952d92f44072dcb6355821c4ccde0b008304118f70aa6019a93461e3e6"
+  },
+  {
+    "file": "results/verification_improved/e/random/test_0.1/seed_42/top_candidates.csv",
+    "bytes": 3930261,
+    "sha256": "7b6477ce75f4837516a6f1cd7c4027d8f7ac68b7c8aa9675908c7387c2d31d8c"
+  },
+  {
+    "file": "results/verification_improved/e/random/test_0.1/seed_42/validation.csv",
+    "bytes": 2343,
+    "sha256": "c0d260afe9819795b1e370c086faedf221b4c2e192444a41e1560124e14dc3f3"
+  },
+  {
+    "file": "results/verification_improved/e/random/test_0.1/seed_42/validation_cache.json",
+    "bytes": 59,
+    "sha256": "21756d5f9d3cbf083625e4c8012b35fd9302d0ac2a6b96c44d115e358e655292"
+  },
+  {
+    "file": "results/verification_improved/environment.json",
+    "bytes": 434,
+    "sha256": "f15ba75b229215cfaad09e09499791148c664bee47beee08e1cd1fb02edb020b"
+  },
+  {
+    "file": "results/verification_improved/gpcr/random/test_0.1/seed_42/method_info.json",
+    "bytes": 2613,
+    "sha256": "5097d8f400aeacbfce9b772d689a066a5ba5ba4e585d9d486125bec32a14847d"
+  },
+  {
+    "file": "results/verification_improved/gpcr/random/test_0.1/seed_42/metrics.csv",
+    "bytes": 4546,
+    "sha256": "358258f5bb534a021757838c737fae763a0bf469c83a4b67571da2907e139503"
+  },
+  {
+    "file": "results/verification_improved/gpcr/random/test_0.1/seed_42/per_drug.csv",
+    "bytes": 78398,
+    "sha256": "2a201481b0f006015a812e414aa291e3678712061d481d9cc0db163be31634e9"
+  },
+  {
+    "file": "results/verification_improved/gpcr/random/test_0.1/seed_42/split_details.json",
+    "bytes": 545,
+    "sha256": "58e15b957eaaa517fefdefb1242113428fa52b8d773583f4bf95e0ce82faad60"
+  },
+  {
+    "file": "results/verification_improved/gpcr/random/test_0.1/seed_42/subgroup_metrics.csv",
+    "bytes": 12364,
+    "sha256": "d4b30a44700c39878d2340136a71481b2ba708e6a632f35620231b5e4feee980"
+  },
+  {
+    "file": "results/verification_improved/gpcr/random/test_0.1/seed_42/top_candidates.csv",
+    "bytes": 1945206,
+    "sha256": "b1becb0f990d4e1655594108cbe59f13d9fd7926a1d7e90f96dccdcf49c922f6"
+  },
+  {
+    "file": "results/verification_improved/gpcr/random/test_0.1/seed_42/validation.csv",
+    "bytes": 2360,
+    "sha256": "e028c607144f675abbe699a04c40530b40816af4e549ab98764c165de3b70092"
+  },
+  {
+    "file": "results/verification_improved/gpcr/random/test_0.1/seed_42/validation_cache.json",
+    "bytes": 59,
+    "sha256": "21756d5f9d3cbf083625e4c8012b35fd9302d0ac2a6b96c44d115e358e655292"
+  },
+  {
+    "file": "results/verification_improved/ic/random/test_0.1/seed_42/method_info.json",
+    "bytes": 2627,
+    "sha256": "df985642742a8af41511e79c6f1b8edbda9c2c688810fbdbe2426fc7ae786271"
+  },
+  {
+    "file": "results/verification_improved/ic/random/test_0.1/seed_42/metrics.csv",
+    "bytes": 4615,
+    "sha256": "706b68d2ef763b0f4e3ca5884c56ae0297850706e2e465c74627e915a8926b06"
+  },
+  {
+    "file": "results/verification_improved/ic/random/test_0.1/seed_42/per_drug.csv",
+    "bytes": 76904,
+    "sha256": "542dde04280d319f390f44d8150c7ef5d46c5a93e2c2556dfe3415c7ad3ab75f"
+  },
+  {
+    "file": "results/verification_improved/ic/random/test_0.1/seed_42/split_details.json",
+    "bytes": 548,
+    "sha256": "4f0147efd10dc6e2053e078f6f82f4873959089c714172f139f6aa6e545c1b88"
+  },
+  {
+    "file": "results/verification_improved/ic/random/test_0.1/seed_42/subgroup_metrics.csv",
+    "bytes": 12589,
+    "sha256": "bfa6d3894de751c61dc9424d298af7fbc6753d1e7c0cbccd3c1350215d76dd49"
+  },
+  {
+    "file": "results/verification_improved/ic/random/test_0.1/seed_42/top_candidates.csv",
+    "bytes": 1853532,
+    "sha256": "bebd1772e464fb4b4faafc750437f45b2fdbd7aa7b2750526e36d86ff2319d02"
+  },
+  {
+    "file": "results/verification_improved/ic/random/test_0.1/seed_42/validation.csv",
+    "bytes": 2350,
+    "sha256": "d82331de401bd07fd10fb34043c11e031592de01884fc3e6c86d2dd341e0b72c"
+  },
+  {
+    "file": "results/verification_improved/ic/random/test_0.1/seed_42/validation_cache.json",
+    "bytes": 59,
+    "sha256": "21756d5f9d3cbf083625e4c8012b35fd9302d0ac2a6b96c44d115e358e655292"
+  },
+  {
+    "file": "results/verification_improved/input_manifest.json",
+    "bytes": 2530,
+    "sha256": "11c3b666c0c7691b8c8be4c160aefb225480279dbb324e0b172a4332b72ce75b"
+  },
+  {
+    "file": "results/verification_improved/metrics.csv",
+    "bytes": 16977,
+    "sha256": "e96e36403d43c6c671a885ac3a82183680408751542230117e5b88f28ede10d4"
+  },
+  {
+    "file": "results/verification_improved/nr/random/test_0.1/seed_42/method_info.json",
+    "bytes": 2595,
+    "sha256": "8f084932f557df0100f53fbf0b5515522bcb4ccb0de32578fb5257c7ffcc972d"
+  },
+  {
+    "file": "results/verification_improved/nr/random/test_0.1/seed_42/metrics.csv",
+    "bytes": 4558,
+    "sha256": "5b8ba226b0683a917870a1bf905371c1822fc2d5b190fe4eba87f6075c6ea0c5"
+  },
+  {
+    "file": "results/verification_improved/nr/random/test_0.1/seed_42/per_drug.csv",
+    "bytes": 18635,
+    "sha256": "81bccf89eeabaf4d2739156b7374b4f0ef159dc249867298de79a9b58b45c5dd"
+  },
+  {
+    "file": "results/verification_improved/nr/random/test_0.1/seed_42/split_details.json",
+    "bytes": 522,
+    "sha256": "8f70b890720e7ed2630d67c8d393725847dccf712c6bb5f256830464495b2741"
+  },
+  {
+    "file": "results/verification_improved/nr/random/test_0.1/seed_42/subgroup_metrics.csv",
+    "bytes": 11346,
+    "sha256": "ce363556ddd2d5e4c5dd772f2414d680c5947c9d69d5a92e582e79d3ae8c7d44"
+  },
+  {
+    "file": "results/verification_improved/nr/random/test_0.1/seed_42/top_candidates.csv",
+    "bytes": 461452,
+    "sha256": "a4f9a164164739c673e08be267f2ea4c27216214687840331196f61be03e376c"
+  },
+  {
+    "file": "results/verification_improved/nr/random/test_0.1/seed_42/validation.csv",
+    "bytes": 2347,
+    "sha256": "20bf184b7cbb132ee64db603e8c308c8da5fab306f8d70cad35f206a5ccd4acf"
+  },
+  {
+    "file": "results/verification_improved/nr/random/test_0.1/seed_42/validation_cache.json",
+    "bytes": 59,
+    "sha256": "21756d5f9d3cbf083625e4c8012b35fd9302d0ac2a6b96c44d115e358e655292"
+  },
+  {
+    "file": "results/verification_improved/status.json",
+    "bytes": 67,
+    "sha256": "1eb61d69d7937e5d29fa2054e7d34751baaef8d78bcd27c48a8916071ffc4040"
+  },
+  {
+    "file": "results/verification_improved/subgroup_metrics.csv",
+    "bytes": 47798,
+    "sha256": "3775dcc64e8338207fbcadfe65e285487e59497eda393adaae2c731554999b7c"
+  },
+  {
+    "file": "results/verification_improved/subgroup_summary.csv",
+    "bytes": 42560,
+    "sha256": "8686f1a62af9a4d51ea99c6d88e3cd68a2600954b127165e63a864b188cadd75"
+  },
+  {
+    "file": "results/verification_improved/summary.csv",
+    "bytes": 14428,
+    "sha256": "2f496b4b7142a8510c64d48a9b7d9a60ccf4d5b3a3c865dda3c39c39fea7f3a6"
+  },
+  {
+    "file": "tools/package_submission.py",
+    "bytes": 3008,
+    "sha256": "41cc90bfef34d9e357467f0b7684e0f038d3b60fe6397585fb7ba44a47a00139"
+  }
+]

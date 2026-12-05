@@ -1,0 +1,132 @@
+{
+  "datasets": [
+    "nr",
+    "gpcr",
+    "ic",
+    "e"
+  ],
+  "seed": 42,
+  "mode": "random",
+  "test_fraction": 0.1,
+  "validation_fraction_of_remaining": 0.1,
+  "visible_graph": "training edges only; validation and test edges remain hidden",
+  "parameters": {
+    "alpha": 0.5,
+    "top_k": null,
+    "q": 1.0,
+    "adaptive": false,
+    "k_drug": null,
+    "k_protein": null,
+    "repeats": 5
+  },
+  "warmups_per_implementation": 1,
+  "execution_order": "loop/vectorized, then vectorized/loop, alternating each repetition",
+  "timing_scope": "complete scoring only; excludes loading, splitting, numerical verification and I/O",
+  "memory_tracing": false,
+  "speedup_definition": "loop median / vectorized median",
+  "allclose": {
+    "rtol": 1e-10,
+    "atol": 1e-12
+  },
+  "input_files": {
+    "nr": [
+      {
+        "file": "nr_admat_dgc.txt",
+        "bytes": 3393,
+        "sha256": "74256ec88b415dbdb93735e93797955e82587f3154988e99787a4e604111963b"
+      },
+      {
+        "file": "nr_simmat_dc.txt",
+        "bytes": 24957,
+        "sha256": "f80e101f284934b85c5dc7601ecaca2cc86c62a946141b2587f3ac8482c9a7c1"
+      },
+      {
+        "file": "nr_simmat_dg.txt",
+        "bytes": 12303,
+        "sha256": "5bf651f310b037320fe5d8aa61dfa15e0d8af4b0fd50c3969201085e64b631e1"
+      },
+      {
+        "file": "bind_orfhsa_drug_nr.txt",
+        "bytes": 1431,
+        "sha256": "22780b068eb828fe17f447a8ebb71b5ab3c3d0ef3f115163e584575e926d99df"
+      }
+    ],
+    "gpcr": [
+      {
+        "file": "gpcr_admat_dgc.txt",
+        "bytes": 44686,
+        "sha256": "49b2a8a0139dac3116399618bfefc9d1afcc276ce31b7de4e241d1b6e62ef8ab"
+      },
+      {
+        "file": "gpcr_simmat_dc.txt",
+        "bytes": 417709,
+        "sha256": "ba9c1cf096f0f688d1341fec22ebdecb63162005394d3b5ec3e2f2ef3fd40df9"
+      },
+      {
+        "file": "gpcr_simmat_dg.txt",
+        "bytes": 167125,
+        "sha256": "c58c4311d2086a6914208ed0914598528ce54ade88eb52b0f737eedcaf5001e4"
+      },
+      {
+        "file": "bind_orfhsa_drug_gpcr.txt",
+        "bytes": 9932,
+        "sha256": "b2e8eab957d9fd82bcfe1df8cbbcdf743c3a8805138de450bea482962aca80fa"
+      }
+    ],
+    "ic": [
+      {
+        "file": "ic_admat_dgc.txt",
+        "bytes": 88816,
+        "sha256": "ac9df3498bc12af5174503e5f1e09ce26a6d78d753861a5eca55425f9f9ae2c9"
+      },
+      {
+        "file": "ic_simmat_dc.txt",
+        "bytes": 365986,
+        "sha256": "c1078ca88528d75ddb43d4ed2559391d7d8f5375ec572e6e9112e519d9cdbbf9"
+      },
+      {
+        "file": "ic_simmat_dg.txt",
+        "bytes": 790045,
+        "sha256": "e15626145623124ad42a45412c544d5fed5e079003727df784d29ed3ca72efef"
+      },
+      {
+        "file": "bind_orfhsa_drug_ic.txt",
+        "bytes": 23676,
+        "sha256": "31166929b5b0837acc1f2553061365731192fc39c1e2916ea8d84874fac96bf4"
+      }
+    ],
+    "e": [
+      {
+        "file": "e_admat_dgc.txt",
+        "bytes": 599428,
+        "sha256": "bf73f8f0c1a71f9fe92d1e0d8a1065a1122b383532cd47fc73df1cb0d9ba6c10"
+      },
+      {
+        "file": "e_simmat_dc.txt",
+        "bytes": 1624549,
+        "sha256": "28105b9570c91b4eac688eaf92db2e4aacb7117bc8665cab527fc5d45cd83606"
+      },
+      {
+        "file": "e_simmat_dg.txt",
+        "bytes": 8342867,
+        "sha256": "14816c2bba2193d62f52ab53bd51fe9a490b28e98cf33df392a5da2bf24e5607"
+      },
+      {
+        "file": "bind_orfhsa_drug_e.txt",
+        "bytes": 46907,
+        "sha256": "54287ef4cde5713126187f6a399eccbcfebe4c2aa227b5ff4610a3baeb572e28"
+      }
+    ]
+  },
+  "source_sha256": {
+    "benchmark_efficiency.py": "8ada2e50cf5c8cf75d5390b038b5a34d0694657fca672bba32bc38a0f665077a",
+    "data.py": "728abedfaa7b5ad14f224138df223eba3ca3217c0fad899a5cea6b2e15c195e8",
+    "evaluation.py": "2068d3430718392b534ca729bfff35dd07eb7c07deb46c46d2a87da659050b7d",
+    "plot_results.py": "ebdec86896a0f6a8c63815d4185c68b7310a2cd50d7825c7da4104adeabb3cf4",
+    "run.py": "c67a9bf26ac318ffde9c0728eda2e357377504f77d91041eda849f847a0849f3",
+    "rwr.py": "08588aa620d1dc51bf4895b34a30779db4843e34392e537bb55cb226a444bffa",
+    "scoring.py": "ac3950ee0aeb49b6d2a49c036566abcdaff9ad5f36b082cf12006b39bdd19f45",
+    "split.py": "9c2f216d359251ef3ae873766bc245665ab6129394769cb99f2d7bc0dd887ae6",
+    "summarize_results.py": "226602b84636434bc0878dfa10619851308b339ad26032a69d0e8b0e9b07cec4"
+  }
+}
